@@ -1,0 +1,1 @@
+[["Cantidad de mediciones de consumo","γ count(id_fact) → registros (fact_consumo_agua)"],["Niveles de desarrollo","π id_indice_des, indice_des (dim_indice_des)"],["¿Cómo varían agua y clima por bimestre?","AB ⋈ CB (definiciones y árbol en almacen-y-formas-normales.md)"]]
