@@ -1,0 +1,53 @@
+name: farmacia-practica68
+services:
+  db:
+    image: postgres:17
+    env_file: .env.example
+    volumes:
+      - datos:/var/lib/postgresql/data
+      - ./practica6-8/base/01-esquema.sql:/docker-entrypoint-initdb.d/01-esquema.sql:ro
+      - ./practica6-8/base/02-datos.sql:/docker-entrypoint-initdb.d/02-datos.sql:ro
+      - ./practica6-8/migraciones/001-catalogo.sql:/docker-entrypoint-initdb.d/03-migracion.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U practica -d farmacia && psql -U practica -d farmacia -Atc 'SELECT 1 FROM ejercicio.reconstruida LIMIT 1'"]
+      interval: 3s
+      timeout: 4s
+      retries: 60
+  agua:
+    build:
+      context: ./practica6-8/agua
+    env_file: .env.example
+    environment:
+      POSTGRES_DB: data_warehouse
+    volumes:
+      - agua_datos:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U practica -d data_warehouse && psql -U practica -d data_warehouse -Atc 'SELECT 1 FROM fact_consumo_agua LIMIT 1'"]
+      interval: 5s
+      timeout: 5s
+      retries: 120
+  consultas:
+    build: ./practica6-8
+    env_file: .env.example
+    environment:
+      PGHOST: db
+    depends_on:
+      agua:
+        condition: service_healthy
+      db:
+        condition: service_healthy
+    volumes:
+      - ./practica6-8:/practica
+    working_dir: /practica
+    command: ["python", "relax/exportar-grupo.py"]
+  capturas:
+    profiles: ["evidencia"]
+    build:
+      context: ./practica6-8/relax
+      dockerfile: Dockerfile.capturas
+    volumes:
+      - ./practica6-8:/practica
+volumes:
+  datos:
+
+  agua_datos:
