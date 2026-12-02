@@ -1,0 +1,33 @@
+== 0. estado limpio
+== 1. carga a staging (COPY del cliente)
+      tabla      | leidas 
+-----------------+--------
+ staging_consumo |  71102
+ staging_clima   |   4344
+(2 rows)
+
+== 2. dimensiones
+psql:/home/claude/gabrielhuav/data_warehouse_ijcopi/warehouse/etl/2_geo.sql:77: NOTICE:  table "dim_ubicacion_adyacencia" does not exist, skipping
+psql:/home/claude/gabrielhuav/data_warehouse_ijcopi/warehouse/etl/2_geo.sql:107: NOTICE:  2_geo: 1553 ubicaciones con coordenada, 27030 pares adyacentes
+== 3. hechos
+== Informe
+       tabla       | filas 
+-------------------+-------
+ dim_tiempo        |   181
+ dim_ubicacion     |  1553
+ dim_indice_des    |     4
+ fact_consumo_agua | 70886
+ fact_clima        |   181
+(5 rows)
+
+ consumo_leidas | consumo_insertadas | consumo_rechazadas 
+----------------+--------------------+--------------------
+          71102 |              70886 |                216
+(1 row)
+
+ clima_dias_leidos | clima_dias_insertados | clima_dias_rechazados 
+-------------------+-----------------------+-----------------------
+               181 |                   181 |                     0
+(1 row)
+
+exit=0

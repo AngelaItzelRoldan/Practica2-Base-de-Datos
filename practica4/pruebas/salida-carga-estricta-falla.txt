@@ -1,0 +1,172 @@
+psql:poblar/cargar.sql:7: NOTICE:  drop cascades to 10 other objects
+DETAIL:  drop cascades to table categoria
+drop cascades to table fabricante
+drop cascades to table producto
+drop cascades to table medicamento
+drop cascades to table otro_producto
+drop cascades to table compra
+drop cascades to table detalle_compra
+drop cascades to table lote
+drop cascades to table venta
+drop cascades to table detalle_venta
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ setval 
+--------
+     20
+(1 row)
+
+ setval 
+--------
+     61
+(1 row)
+
+ setval 
+--------
+    490
+(1 row)
+
+ setval 
+--------
+    300
+(1 row)
+
+ setval 
+--------
+   1000
+(1 row)
+
+
+=== Informe de carga ===
+     tabla      | leidas | insertadas | rechazadas 
+----------------+--------+------------+------------
+ categoria      |     20 |         20 |          0
+ fabricante     |     61 |         61 |          0
+ producto       |    490 |        464 |         26
+ medicamento    |    445 |        405 |         40
+ otro_producto  |     45 |         45 |          0
+ compra         |    300 |        300 |          0
+ detalle_compra |   1183 |       1141 |         42
+ lote           |   1055 |       1022 |         33
+ venta          |   1000 |       1000 |          0
+ detalle_venta  |   2311 |       2215 |         96
+(10 rows)
+
+ leidas | insertadas | rechazadas 
+--------+------------+------------
+   6910 |       6673 |        237
+(1 row)
+
+--- Rechazos por restriccion ---
+     tabla      |          restriccion           | filas 
+----------------+--------------------------------+-------
+ detalle_compra | fk_dcompra_producto            |    42
+ detalle_venta  | fk_dventa_producto             |    96
+ lote           | fk_lote_producto               |    33
+ medicamento    | dato invalido (SQLSTATE 22001) |    20
+ medicamento    | fk_medicamento_producto        |    20
+ producto       | dato invalido (SQLSTATE 22001) |    26
+(6 rows)
+
+HAY FILAS RECHAZADAS: se deshace toda la carga (use permitir_rechazos=1 para cargar solo las validas).
+psql:poblar/cargar.sql:102: ERROR:  carga cancelada por filas rechazadas
+CONTEXT:  PL/pgSQL function inline_code_block line 1 at RAISE
+exit=3

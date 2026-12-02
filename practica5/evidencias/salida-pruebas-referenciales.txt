@@ -1,0 +1,82 @@
+=== R1 INSERT hijo sin padre: detalle_venta con venta inexistente (fk_dventa_venta)
+psql:practica5/sql/pruebas-referenciales.sql:13: ERROR:  insert or update on table "detalle_venta" violates foreign key constraint "fk_dventa_venta"
+DETAIL:  Key (venta_id)=(999999) is not present in table "venta".
+=== R2 INSERT hijo sin padre: producto con categoria inexistente (fk_producto_categoria)
+psql:practica5/sql/pruebas-referenciales.sql:16: ERROR:  insert or update on table "producto" violates foreign key constraint "fk_producto_categoria"
+DETAIL:  Key (categoria_id)=(999) is not present in table "categoria".
+=== R3 DELETE padre con hijos (RESTRICT): borrar una categoria con productos
+psql:practica5/sql/pruebas-referenciales.sql:19: ERROR:  update or delete on table "categoria" violates foreign key constraint "fk_producto_categoria" on table "producto"
+DETAIL:  Key (id)=(1) is still referenced from table "producto".
+=== R4 DELETE padre con hijos (RESTRICT): borrar un fabricante con productos
+psql:practica5/sql/pruebas-referenciales.sql:22: ERROR:  update or delete on table "fabricante" violates foreign key constraint "fk_producto_fabricante" on table "producto"
+DETAIL:  Key (id)=(1) is still referenced from table "producto".
+=== R5 DELETE padre con historial (RESTRICT): borrar un producto con lotes y ventas
+psql:practica5/sql/pruebas-referenciales.sql:25: ERROR:  update or delete on table "producto" violates foreign key constraint "fk_dcompra_producto" on table "detalle_compra"
+DETAIL:  Key (id)=(140) is still referenced from table "detalle_compra".
+=== R6 DELETE en CASCADE: borrar una venta borra sus lineas
+BEGIN
+ lineas_antes 
+--------------
+            3
+(1 row)
+
+DELETE 1
+ lineas_despues 
+----------------
+              0
+(1 row)
+
+ROLLBACK
+=== R7 UPDATE en CASCADE: cambiar el id de una categoria actualiza sus productos
+BEGIN
+ productos_con_categoria_antes 
+-------------------------------
+                            32
+(1 row)
+
+UPDATE 1
+ productos_con_categoria_5000 
+------------------------------
+                           32
+(1 row)
+
+ROLLBACK
+=== R8 Borrar una compra que ya origino lotes: CASCADE a detalle_compra, pero RESTRICT de lote lo impide
+psql:practica5/sql/pruebas-referenciales.sql:42: ERROR:  update or delete on table "detalle_compra" violates foreign key constraint "fk_lote_dcompra" on table "lote"
+DETAIL:  Key (compra_id, producto_id)=(1, 140) is still referenced from table "lote".
+=== R9 Llave compuesta: lote que cita una compra en la que ese producto no esta (fk_lote_dcompra)
+psql:practica5/sql/pruebas-referenciales.sql:46: ERROR:  insert or update on table "lote" violates foreign key constraint "fk_lote_dcompra"
+DETAIL:  Key (compra_id, producto_id)=(2, 140) is not present in table "detalle_compra".
+=== R10 Llave compuesta con NULL: lote sin compra (inventario inicial) SI se permite
+BEGIN
+ producto_id | numerolote | compra_id 
+-------------+------------+-----------
+         140 | LOTE-R10   |          
+(1 row)
+
+INSERT 0 1
+ROLLBACK
+=== R11 Especializacion disjunta: un otro_producto no puede ser tambien medicamento
+psql:practica5/sql/pruebas-referenciales.sql:55: ERROR:  El producto 13 ya es otro_producto; no puede ser medicamento
+CONTEXT:  PL/pgSQL function fn_producto_disjunto() line 4 at RAISE
+=== R12 Especializacion total: producto sin subtipo se rechaza al COMMIT (restriccion diferida)
+BEGIN
+INSERT 0 1
+psql:practica5/sql/pruebas-referenciales.sql:60: ERROR:  El producto 496 no es medicamento ni otro_producto
+CONTEXT:  PL/pgSQL function fn_producto_total() line 8 at RAISE
+=== R13 Especializacion total cumplida: producto y medicamento en la misma transaccion SI pasa; luego DELETE producto -> CASCADE a medicamento
+BEGIN
+INSERT 0 1
+INSERT 0 1
+ medicamentos_antes 
+--------------------
+                  1
+(1 row)
+
+DELETE 1
+ medicamentos_despues 
+----------------------
+                    0
+(1 row)
+
+COMMIT

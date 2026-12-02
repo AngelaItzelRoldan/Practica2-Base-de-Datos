@@ -1,0 +1,81 @@
+=== E1 UPDATE simple con WHERE: subir 10 % el precio de un producto
+BEGIN
+ id | nombre  | precioventa 
+----+---------+-------------
+  1 | A.s.cor |      424.00
+(1 row)
+
+UPDATE 1
+ id | nombre  | precioventa 
+----+---------+-------------
+  1 | A.s.cor |      466.40
+(1 row)
+
+ROLLBACK
+=== E2 UPDATE rechazado por restriccion: dejar el precio en negativo
+psql:practica5/sql/edicion-de-valores.sql:14: ERROR:  new row for relation "producto" violates check constraint "ck_producto_precio_pos"
+DETAIL:  Failing row contains (1, A.s.cor, Frasco Gotero 24 Ml. 1.000 G., Solución Gotas, 1 g / 100 mL, -5.00, ACTIVO, 10, 23).
+=== E3 UPDATE que cambia una llave en una tabla referenciada: se prueba en R7 (CASCADE)
+=== E4 Transaccion con ROLLBACK: una venta con su linea se deshace completa
+BEGIN
+INSERT 0 1
+INSERT 0 1
+ ventas | lineas 
+--------+--------
+      1 |      1
+(1 row)
+
+ROLLBACK
+ ventas_tras_rollback | lineas_tras_rollback 
+----------------------+----------------------
+                    0 |                    0
+(1 row)
+
+=== E5 Todo o nada: la segunda linea falla (producto inexistente) y toda la venta debe deshacerse
+BEGIN
+INSERT 0 1
+INSERT 0 1
+psql:practica5/sql/edicion-de-valores.sql:30: ERROR:  insert or update on table "detalle_venta" violates foreign key constraint "fk_dventa_producto"
+DETAIL:  Key (producto_id)=(999999) is not present in table "producto".
+ROLLBACK
+ venta_queda_en_la_base 
+------------------------
+                      0
+(1 row)
+
+=== E6 SAVEPOINT: se descarta solo la linea mala y se conserva el resto de la transaccion (aqui se revierte al final para no alterar los datos)
+BEGIN
+INSERT 0 1
+INSERT 0 1
+SAVEPOINT
+psql:practica5/sql/edicion-de-valores.sql:39: ERROR:  insert or update on table "detalle_venta" violates foreign key constraint "fk_dventa_producto"
+DETAIL:  Key (producto_id)=(999999) is not present in table "producto".
+ROLLBACK
+ venta_id | producto_id | cantidad 
+----------+-------------+----------
+     1006 |           1 |        1
+(1 row)
+
+ROLLBACK
+=== E7 Una operacion de varias tablas: descontar 3 piezas de un lote, y un descuento que dejaria el stock negativo
+BEGIN
+ antes 
+-------
+    80
+(1 row)
+
+UPDATE 1
+ despues 
+---------
+      77
+(1 row)
+
+--- intentar vender mas de lo disponible: disponibles quedaria negativo (ck_lote_cantidades)
+psql:practica5/sql/edicion-de-valores.sql:50: ERROR:  new row for relation "lote" violates check constraint "ck_lote_cantidades"
+DETAIL:  Failing row contains (2, L2604-2-2138, null, 2025-12-24, 2028-02-14, 89, -999923, DISPONIBLE).
+ROLLBACK
+ al_final 
+----------
+       80
+(1 row)
+

@@ -1,0 +1,78 @@
+=== 2.5.1 Tablas, filas y granularidad
+          tabla           | filas 
+--------------------------+-------
+ fact_consumo_agua        | 70886
+ fact_clima               |   181
+ dim_tiempo               |   181
+ dim_ubicacion            |  1553
+ dim_indice_des           |     4
+ dim_ubicacion_adyacencia | 27030
+(6 rows)
+--- fechas distintas, ubicaciones distintas y filas por (ubicacion, fecha, nivel)
+ fechas | ubicaciones | filas | grupos_ubic_fecha_nivel_con_varias_filas | maximo_filas_en_un_grupo 
+--------+-------------+-------+------------------------------------------+--------------------------
+      3 |        1553 | 70886 |                                     8132 |                      111
+(1 row)
+--- filas totalmente iguales (todas las medidas)
+ filas | filas_repetidas_exactas 
+-------+-------------------------
+ 70886 |                    2490
+(1 row)
+--- ejemplo: una colonia y un bimestre con muchas filas
+    alcaldia    |       colonia        | id_tiempo | id_indice_des | consumo_total 
+----------------+----------------------+-----------+---------------+---------------
+ MIGUEL HIDALGO | LOMAS DE CHAPULTEPEC |       109 |             1 |             0
+ MIGUEL HIDALGO | LOMAS DE CHAPULTEPEC |       109 |             4 |        129.32
+ MIGUEL HIDALGO | LOMAS DE CHAPULTEPEC |       109 |             4 |        140.91
+ MIGUEL HIDALGO | LOMAS DE CHAPULTEPEC |       109 |             4 |         335.5
+ MIGUEL HIDALGO | LOMAS DE CHAPULTEPEC |       109 |             3 |        342.21
+ MIGUEL HIDALGO | LOMAS DE CHAPULTEPEC |       109 |             3 |        342.21
+(6 rows)
+=== 2.5.2 Llaves foraneas declaradas (p = primaria, f = foranea, u = unica)
+       tabla       |               conname                | contype 
+-------------------+--------------------------------------+---------
+ dim_tiempo        | dim_tiempo_pkey                      | p
+ dim_tiempo        | dim_tiempo_fecha_key                 | u
+ dim_ubicacion     | dim_ubicacion_pkey                   | p
+ dim_indice_des    | dim_indice_des_pkey                  | p
+ fact_consumo_agua | fact_consumo_agua_id_indice_des_fkey | f
+ fact_consumo_agua | fact_consumo_agua_id_tiempo_fkey     | f
+ fact_consumo_agua | fact_consumo_agua_id_ubicacion_fkey  | f
+ fact_consumo_agua | fact_consumo_agua_pkey               | p
+ fact_clima        | fact_clima_id_tiempo_fkey            | f
+ fact_clima        | fact_clima_pkey                      | p
+(10 rows)
+--- tablas sin ninguna restriccion
+          tabla           
+--------------------------
+ dim_ubicacion_adyacencia
+(1 row)
+--- huerfanos: hechos que apuntan a una dimension que no existe (esperado 0)
+ consumo_sin_ubicacion | consumo_sin_tiempo | consumo_sin_indice | clima_sin_tiempo 
+-----------------------+--------------------+--------------------+------------------
+                     0 |                  0 |                  0 |                0
+(1 row)
+--- hechos con llave vacia (una FK acepta NULL si la columna no es NOT NULL)
+ sin_tiempo | sin_ubicacion | sin_indice 
+------------+---------------+------------
+          0 |             0 |          0
+(1 row)
+--- huerfanos en la tabla sin llaves: adyacencias que apuntan a una ubicacion que no existe
+ origen_inexistente | vecino_inexistente 
+--------------------+--------------------
+                  0 |                  0
+(1 row)
+=== 2.5.3 Llaves foraneas agregadas en una COPIA de la tabla que no las tiene (dim_ubicacion_adyacencia)
+BEGIN
+SELECT 27030
+ALTER TABLE
+ALTER TABLE
+--- las dos llaves se agregaron sin error: los datos las cumplen. Prueba de que funcionan:
+psql:/tmp/z/practica5/sql/integridad-almacen.sql:42: ERROR:  insert or update on table "ady_copia" violates foreign key constraint "fk_ady_origen"
+DETAIL:  Key (id_origen)=(999999) is not present in table "dim_ubicacion".
+ROLLBACK
+--- consecuencia en la carga: una fila del archivo sin colonia no encuentra su ubicacion (el JOIN la descarta en silencio)
+ filas_del_archivo | filas_en_hechos | filas_perdidas_en_la_carga 
+-------------------+-----------------+----------------------------
+             71102 |           70886 |                        216
+(1 row)
