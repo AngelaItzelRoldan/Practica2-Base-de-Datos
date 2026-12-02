@@ -1,0 +1,16 @@
+id,nombre,presentacion,contenido,precioventa,estado,categoria_id,fabricante_id
+10,Vitamina D,Caja,,100,ACTIVO,5,10
+11,Amoxicilina,Caja,,110,ACTIVO,11,11
+12,Cefalexina,Caja,,120,ACTIVO,11,1
+13,Gasas,Paquete,,130,ACTIVO,6,2
+14,Vendas,Paquete,,140,ACTIVO,6,3
+15,Jabón,Paquete,,150,ACTIVO,7,4
+16,Gel limpiador,Paquete,,160,ACTIVO,7,5
+17,Termómetro,Paquete,,170,ACTIVO,8,6
+18,Pastillero,Paquete,,180,ACTIVO,8,7
+19,Cubrebocas,Paquete,,190,ACTIVO,9,8
+20,Guantes,Paquete,,200,ACTIVO,9,9
+21,Crema,Paquete,,210,ACTIVO,10,10
+22,Toallitas,Paquete,,220,ACTIVO,10,11
+23,Algodón,Paquete,,230,ACTIVO,6,1
+24,Cinta médica,Paquete,,240,ACTIVO,6,2
