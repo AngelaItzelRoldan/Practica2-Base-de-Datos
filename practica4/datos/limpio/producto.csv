@@ -1,0 +1,491 @@
+id,nombre,presentacion,contenido,precioventa,estado,categoria_id,fabricante_id
+1,A.s.cor,"Frasco Gotero 24 Ml. 1.000 G., Solución Gotas",1 g / 100 mL,424.00,ACTIVO,10,23
+2,Acarbosa,Caja con 30 Tabletas de 50 Mg.,,90.00,ACTIVO,4,18
+3,Aciclovir,Caja con Tubo con 5 Gr. Crema 5%,,54.00,ACTIVO,5,18
+4,Aciclovir,Caja o Frasco con 25 Comprimidos de 200 Mg.,,120.00,ACTIVO,5,18
+5,Acido Fólico,Caja con 20 Tabletas de 5 Mg.,,18.00,ACTIVO,10,18
+6,Aclimafel,Caja con 20 Cápsulas de 100 Mg.,,309.45,ACTIVO,10,18
+7,Adalat Oros,Caja con 30 Tabletas de 30 Mg. Liberación Prolongada,,697.00,ACTIVO,10,18
+8,Aderogyl 15,Caja con 5 Ampolletas. Solución 3 Ml. Bebible,,140.00,ACTIVO,10,18
+9,Adimod,Caja con 10 Frascos con 7 Ml. 400 Mg./7ml. Solución,400 mg / 7 mL y 800 mg / 7 mL,658.00,ACTIVO,10,3
+10,Afumix,Caja con 4 Tabletas de 37.5 Mg./500 Mg.,37.5mg / 500mg,750.00,ACTIVO,5,33
+11,Afungil,Caja con 1+1 Cápsula de 150 Mg.,,514.00,ACTIVO,10,18
+12,Agrifen,Caja con 10 Tabletas,,31.50,ACTIVO,10,18
+13,Agua Oxigenada,Botella 185 Ml.,,19.00,ACTIVO,9,61
+14,Agua Oxigenada,Botella 224 Ml.,,23.00,ACTIVO,9,29
+15,Agua Oxigenada,Botella 230 Ml.,,18.00,ACTIVO,9,47
+16,Agua Oxigenada,Botella 420 Ml.,,22.00,ACTIVO,9,38
+17,Agua Oxigenada,Botella 420 Ml.,,22.50,ACTIVO,9,61
+18,Agua Oxigenada,Botella 480 Ml.,,24.00,ACTIVO,9,60
+19,Alcohol,Botella 1 Lt. Etílico Desnaturalizado,,85.00,ACTIVO,9,39
+20,Alcohol,Botella 1000 Ml. Etílico Desnaturalizado. 70°,,75.50,ACTIVO,9,58
+21,Alcohol,Botella 125 Ml. Etílico Desnaturalizado. 70°,,31.00,ACTIVO,9,61
+22,Alcohol,Botella 480 Ml. Etílico Desnaturalizado. 70°,,69.50,ACTIVO,9,61
+23,Alcohol,Botella 500 Ml. Etílico Desnaturalizado,,49.00,ACTIVO,9,41
+24,Alcohol,Botella 500 Ml. Etílico Desnaturalizado. 70°,,51.00,ACTIVO,9,13
+25,Alcohol,Botella 500 Ml. Etílico Desnaturalizado. 70°,,48.00,ACTIVO,9,38
+26,Alcohol,Botella 500 Ml. Etílico Desnaturalizado. 70°,,51.00,ACTIVO,9,46
+27,Alcohol,Botella 500 Ml. Etílico Desnaturalizado. 70°,,48.00,ACTIVO,9,18
+28,Alcohol,Botella 500 Ml. Etílico Desnaturalizado. 70°,,37.00,ACTIVO,9,58
+29,Alcohol,Botella 500 Ml. Etílico Desnaturalizado. 70°,,49.00,ACTIVO,9,60
+30,Alevian Duo,Caja con 16 Cápsulas de 100 Mg./300 Mg.,100 mg / 300 mg,548.00,ACTIVO,10,59
+31,Alevian Duo,Caja con 32 Cápsulas de 100 Mg./300 Mg.,100 mg / 300 mg,958.00,ACTIVO,10,59
+32,Alevian Duo,Caja con 64 Cápsulas de 100 Mg./300 Mg.,100 mg / 300 mg,1598.00,ACTIVO,10,59
+33,Algodón,Bolsa 200 Gr. Absorbente. Plisado,,62.91,ACTIVO,9,46
+34,Algodón,Bolsa 200 Gr. Absorbente. Plisado,,62.00,ACTIVO,9,18
+35,Algodón,Bolsa 200 Gr. Absorbente. Plisado,,74.00,ACTIVO,9,61
+36,Algodón,Bolsa 50 Gr. Absorbente. Plisado,,21.50,ACTIVO,9,46
+37,Algodón,Bolsa 50 Gr. Absorbente. Plisado,,25.00,ACTIVO,9,61
+38,Alka-seltzer,Caja con 12 Tabletas. Efervescentes,0.324 g/1.976 g/1.0 g y 0.325 g /1.7 g / 1.0 g,45.00,ACTIVO,1,9
+39,Alopurinol,Caja con 20 Tabletas de 300 Mg.,,80.00,ACTIVO,19,18
+40,Alopurinol,Caja con 30 Tabletas de 300 Mg.,,135.00,ACTIVO,19,18
+41,Altruline,Caja con 28 Tabletas de 50 Mg.,50 mg y 100 mg,1800.00,ACTIVO,10,42
+42,Amantadina Clorfenamina Paracetamol,Caja con 24 Cápsulas de 50 Mg./3 Mg./300 Mg.,,65.00,ACTIVO,10,18
+43,Amaryl,Caja con 15 Tabletas de 4 Mg.,"1 mg, 2 mg, 4 mg y 6 mg",1110.00,ACTIVO,10,54
+44,Amaryl M,Caja con 16 Tabletas de 4 Mg./1000 Mg.,,1310.00,ACTIVO,10,18
+45,Ambroxol,Caja con Frasco con 120 Ml. de 15 Mg./5 Ml.,,45.00,ACTIVO,12,18
+46,Ambroxol Dextrometorfano,Frasco con 120 Ml. Jarabe Adulto,,44.00,ACTIVO,10,18
+47,Ambroxol Dextrometorfano,Frasco con 120 Ml. Jarabe Infantil,,61.25,ACTIVO,10,18
+48,Ambroxol Dextrometorfano,Frasco con 150 Ml. Jarabe Adulto,,60.00,ACTIVO,10,18
+49,Ambroxol Dextrometorfano,Frasco con 150 Ml. Jarabe Infantil,,63.50,ACTIVO,10,18
+50,Ambroxol Salbutamol,Frasco con 120 Ml. Solución 0.040 G./0.150 G./100 Ml.,,72.45,ACTIVO,10,18
+51,Amikacina,Caja con Una Ampolleta de 2 Ml. Solución Inyectable de 100 Mg./2 Ml.,,15.50,ACTIVO,5,18
+52,Amikacina,Caja con Una Ampolleta de 2 Ml. Solución Inyectable de 500 Mg./2 Ml.,,57.00,ACTIVO,5,18
+53,Amlodipino,Caja con 10 Tabletas de 5 Mg.,,30.00,ACTIVO,2,18
+54,Amlodipino,Caja con 30 Tabletas de 5 Mg.,,78.00,ACTIVO,2,18
+55,Amoxicilina,Caja con 12 Cápsulas de 500 Mg.,,54.90,ACTIVO,5,18
+56,Amoxicilina,Caja con Frasco con Polvo para 75 Ml. Suspensión 250 Mg./5 Ml.,,36.00,ACTIVO,5,18
+57,"Amoxicilina, Acido Clavulanico",Caja con Frasco con 10 Tabletas de 500 Mg./125 Mg.,,89.00,ACTIVO,5,18
+58,"Amoxicilina, Acido Clavulanico",Caja con Frasco con 10 Tabletas de 875 Mg./125 Mg.,,122.00,ACTIVO,5,18
+59,"Amoxicilina, Acido Clavulanico",Caja con Frasco con Polvo para 60 Ml. y Medida Dosificadora. de 125 Mg./31.25 Mg./5 Ml.,,72.50,ACTIVO,5,18
+60,"Amoxicilina, Acido Clavulanico",Caja con Frasco con Polvo para 60 Ml. y Medida Dosificadora. de 250 Mg./62.5 Mg./5 Ml.,,60.00,ACTIVO,5,18
+61,Amoxiclav. Bid,Caja con Frasco con 14 Tabletas de 875 Mg./125 Mg.,,543.00,ACTIVO,10,18
+62,Ampicilina,Caja con 20 Cápsulas o Tabletas de 500 Mg.,,55.00,ACTIVO,5,18
+63,Ampliron Duo,Caja con 14 Comprimidos de 875/125 Mg.,,654.00,ACTIVO,10,18
+64,Angeliq a,Caja con 28 Comprimidos de 1 Mg./2 Mg.,,1229.00,ACTIVO,10,18
+65,Antiflu-des,Caja con 24 Cápsulas,50 mg / 3 mg / 300 mg,167.50,ACTIVO,10,45
+66,Antiflu-des Jr.,Caja con Frasco con 60 Ml.,0.5 g / 0.02 g / 3 g / 100 mL,148.00,ACTIVO,10,45
+67,Aprovel,Caja con 28 Tabletas de 150 Mg.,150 mg y 300 mg,1650.00,ACTIVO,2,53
+68,Arava,Caja con Frasco con 30 Comprimidos de 20 Mg.,"10 mg, 20 mg y 100 mg",4590.00,ACTIVO,19,53
+69,Arcoxia,Caja con 28 Comprimidos de 90 Mg.,"30 mg, 60 mg, 90 mg, 120 mg",2328.00,ACTIVO,19,56
+70,Arcoxia,Caja con 7 Comprimidos de 120 Mg.,"30 mg, 60 mg, 90 mg, 120 mg",1148.00,ACTIVO,19,56
+71,Artridol,Caja con 20 Cápsulas de 25 Mg./215 Mg./0.75 Mg.,,431.00,ACTIVO,10,18
+72,Asenlix,Caja con 60 Cápsulas de 30 Mg.,30 mg,2314.00,ACTIVO,10,23
+73,Aspirina,Caja con 100 Tabletas de 500 Mg.,500 mg,95.00,ACTIVO,1,9
+74,Aspirina,Caja con 40 Tabletas de 500 Mg.,500 mg,56.70,ACTIVO,1,9
+75,Aspirina Protect,Caja con 28 Tabletas de 100 Mg. Liberación Retardada,100 mg,126.00,ACTIVO,1,9
+76,Atacand,Caja con 28 Tabletas de 16 Mg.,"8 mg, 16 mg y 32 mg",1270.00,ACTIVO,10,51
+77,Atacand,Caja con 28 Tabletas de 8 Mg.,"8 mg, 16 mg y 32 mg",1050.00,ACTIVO,10,51
+78,Atacand Plus,Caja con 28 Tabletas de 16 Mg./12.5 Mg.,16 mg / 12.5 mg y 32 mg / 12.5 mg,1270.00,ACTIVO,10,51
+79,Ativan,Caja con 80 Tabletas de 2 Mg.,1 mg y 2mg,999.40,ACTIVO,18,42
+80,Atorvastatina,Caja con 10 Tabletas de 20 Mg.,,69.90,ACTIVO,4,18
+81,Atorvastatina,Caja con 20 Tabletas de 10 Mg.,,67.00,ACTIVO,4,18
+82,Atorvastatina,Caja con 30 Tabletas de 10 Mg.,,86.00,ACTIVO,4,18
+83,Augmentin 12 H.,Caja con 10 Tabletas 875 Mg./125 Mg.,125 mg / 875 mg,453.00,ACTIVO,10,21
+84,Augmentin 12 H.,Caja con 14 Tabletas de 875 Mg./125 Mg.,125 mg / 875 mg,658.00,ACTIVO,10,21
+85,Avamys 2a,Caja con Frasco 120 Disparos. Suspensión 27.5 Μg./50 Μl.,27.5 mcg / 50 mcL,580.00,ACTIVO,6,21
+86,Avelox 7d,Caja con 7 Tabletas de 400 Mg.,,1202.00,ACTIVO,10,18
+87,Avodart,Caja con 30 Cápsulas de 0.5 Mg.,0.5 mg,1520.00,ACTIVO,11,21
+88,Azitromicina,Caja con 3 Tabletas o Cápsulas de 500 Mg.,,118.00,ACTIVO,5,18
+89,Bactrim F,Caja con 15 Tabletas de 800 Mg./160 Mg.,800 mg/160 mg,450.00,ACTIVO,10,57
+90,Bedoyecta,Caja con 30 Cápsulas,,322.28,ACTIVO,10,18
+91,Bedoyecta-tri,Caja con 5 Jeringas de 2 Ml. Solución Inyectable,,410.00,ACTIVO,10,18
+92,Bencilpenicilina Procainica,Con Bencilpenicilina Cristalina. Caja con Frasco Ámpula con Polvo y Ampolleta con Diluyente de 2 Ml. Suspensión Inyectable 400 000 Ui,,60.00,ACTIVO,5,18
+93,Bencilpenicilina Procainica,Con Bencilpenicilina Cristalina. Caja con Frasco Ámpula con Polvo y Ampolleta con Diluyente de 2 Ml. Suspensión Inyectable 800 000 Ui,,49.75,ACTIVO,5,18
+94,Benzonatato,Caja con 20 Cápsulas de 100 Mg.,,54.00,ACTIVO,12,18
+95,Betametasona,Caja con Ampolleta y Jeringa Desechable. Suspensión Inyectable de 5 Mg./2 Mg.,,66.00,ACTIVO,3,18
+96,Betametasona/ Clotrimazol/ Gentamicina,Caja con Tubo con 25 Gr. 0.05 Gr./1.00 Gr./0.10 Gr.,,40.00,ACTIVO,10,18
+97,Betametasona/ Clotrimazol/ Gentamicina,Caja con Tubo con 40 Gr. 0.05 Gr./1.00 Gr./0.10 Gr.,,36.00,ACTIVO,10,18
+98,Bexident Encias,Caja con Frasco Solución de 250 Ml. Colutorio con Clorhexidina al 0.12%,,465.29,ACTIVO,10,18
+99,Bezafibrato,Caja con 30 Tabletas de 200 Mg.,,64.00,ACTIVO,4,18
+100,Biometrix,2 Cajas con Frasco con 30 Cápsulas C/u,,196.90,ACTIVO,10,18
+101,Biomics,Caja con 6 Cápsulas de 400 Mg.,,1098.00,ACTIVO,10,18
+102,Blopress Plus,Caja con 28 Tabletas de 16 Mg/12.5 Mg.,,1300.00,ACTIVO,10,18
+103,Bonviva,Caja con 1 Comprimido de 150 Mg.,150 mg,1594.00,ACTIVO,10,32
+104,Bredelin,Caja con 7 Tabletas de 500 Mg.,,780.00,ACTIVO,10,18
+105,Bromuro de Pinaverio,Caja con 14 Tabletas de 100 Mg.,,78.00,ACTIVO,10,18
+106,Buscapina Compositum,Caja con 20 Tabletas de 10 Mg./250 Mg.,10 mg / 250 mg,440.00,ACTIVO,10,55
+107,Buscapina Compositum,Caja con 36 Tabletas de 10 Mg./250 Mg.,10 mg / 250 mg,640.00,ACTIVO,10,55
+108,Butilhioscina,Caja con 10 Tabletas o Grageas de 10 Mg.,,40.00,ACTIVO,10,18
+109,Butilhioscina/ Metamizol Sodico,Caja con 10 Grageas de 10 Mg./250 Mg.,,55.50,ACTIVO,10,18
+110,Cafiaspirina,Caja con 100 Tabletas,500 mg / 30 mg,160.00,ACTIVO,1,9
+111,Cafiaspirina,Caja con 24 Tabletas. Forte,500 mg / 30 mg,92.00,ACTIVO,1,9
+112,Cafiaspirina,Caja con 40 Tabletas,500 mg / 30 mg,68.00,ACTIVO,1,9
+113,Calcitriol,Caja con 30 Cápsulas de 0.25 Μg.,,170.00,ACTIVO,4,18
+114,Canesten V,Caja con Tubo con 20 Gr. Crema 2%,2 g / 100 g,163.00,ACTIVO,10,9
+115,Captopril,Caja o Frasco con 30 Tabletas de 25 Mg.,,50.00,ACTIVO,2,18
+116,Carbamazepina,Caja con 20 Tabletas de 200 Mg.,,36.00,ACTIVO,13,18
+117,Cefaclor,Caja con Frasco con Polvo para 75 Ml. y Medida Dosificadora. de 250 Mg./5 Mg.,,259.50,ACTIVO,5,18
+118,Cefalexina,Caja con Frasco con 20 Cápsulas de 500 Mg.,,84.90,ACTIVO,5,18
+119,Cefaxona I.m.,Caja con 1 Frasco Ámpula con 1 Gr. de Polvo y Ampolleta con 3.5 Ml. de Diluyente,,460.00,ACTIVO,10,18
+120,Cefotaxima,Caja con Frasco Ámpula con Polvo y Ampolleta con Diluyente de 4 Ml. Solución Inyectable 1 G. I.m,,150.00,ACTIVO,5,18
+121,Ceftrex Im,"Caja con 1 Frasco Ámpula con 1 Gr. de Polvo, 1 Ampolleta con 3.5 Ml. de Disolvente",,624.00,ACTIVO,10,18
+122,Ceftriaxona,Caja con Frasco Ámpula con Polvo y Ampolleta con 3.5 Ml. de Diluyente. Solución 1.0 Gr.,,70.00,ACTIVO,5,18
+123,Cefuracet,Caja con 10 Tabletas de 500 Mg. Recubiertas,,890.00,ACTIVO,10,18
+124,Cefuroxima,Caja con 10 Tabletas de 500 Mg.,,501.00,ACTIVO,5,18
+125,Cefuroxima,Caja con Frasco con Polvo para 50 Ml. Suspensión 250 Mg./5 Ml.,,236.00,ACTIVO,5,18
+126,Celebrex,Caja con 10 Cápsulas de 200 Mg.,"100 mg, 200 mg y 400 mg",898.00,ACTIVO,19,42
+127,Celebrex,Caja con 20 Cápsulas de 200 Mg.,"100 mg, 200 mg y 400 mg",1679.00,ACTIVO,19,42
+128,Celebrex,Caja con 30 Cápsulas de 200 Mg.,"100 mg, 200 mg y 400 mg",2144.00,ACTIVO,19,42
+129,Celestamine-ns,Caja con 10 Tabletas de 5.0 Mg./0.25 Mg.,5 mg / 100 mg / 100 mL,326.00,ACTIVO,3,9
+130,Celestamine-ns,Caja con 20 Tabletas de 5.0 Mg./0.25 Mg.,5 mg / 100 mg / 100 mL,540.00,ACTIVO,3,9
+131,Celestamine-ns,Caja con Frasco 60 Ml. Solución Pediátrica,5 mg / 100 mg / 100 mL,488.00,ACTIVO,3,9
+132,Celestone Soluspan,Caja con Jeringa Prellenada 1 Ml. Hypak. Suspensión Inyectable,2 . 7 1 m g / 3mg / 1 mL,488.00,ACTIVO,10,56
+133,Cetirizina,Caja con 10 Tabletas de 10 Mg.,,60.00,ACTIVO,10,18
+134,Cholal Modificado,Caja con 10 Ampolletas de 5 Ml. Suplemento Alimenticio. Solución Oral,,458.00,ACTIVO,10,18
+135,Cialis,2 Cajas con 8 Tabletas de 20 Mg. C/u,5 mg y 20 mg,1705.00,ACTIVO,11,14
+136,Cialis,Caja con 1 Tableta de 20 Mg.,5 mg y 20 mg,500.00,ACTIVO,11,14
+137,Cialis,Caja con 28 Tabletas de 5 Mg.,5 mg y 20 mg,3078.00,ACTIVO,11,14
+138,Cialis,Caja con 4 Tabletas de 20 Mg.,5 mg y 20 mg,1735.00,ACTIVO,11,14
+139,Cinarizina,Frasco con 60 Tabletas de 75 Mg.,,54.00,ACTIVO,16,18
+140,Ciproflox,Caja con 12 Cápsulas de 500 Mg,,622.50,ACTIVO,10,18
+141,Ciprofloxacino,Caja con 12 Tabletas de 500 Mg.,,82.00,ACTIVO,5,18
+142,Ciprofloxacino,Caja con 14 Tabletas de 500 Mg.,,150.00,ACTIVO,5,18
+143,Ciprofloxacino,Caja con Frasco con 6 Tabletas de 500 Mg.,,75.00,ACTIVO,5,18
+144,Claritromicina,Caja con 10 Tabletas de 500 Mg.,,145.50,ACTIVO,5,18
+145,Clendix,Caja con 21 Cápsulas de 300 Mg.,,774.00,ACTIVO,10,18
+146,Clexane,Caja con 2 Jeringas con 0.4 Ml. con Dispositivo de Seguridad. Solución Inyectable 40 Mg.,,1988.00,ACTIVO,10,18
+147,Clindamicina,Caja con 16 Cápsulas de 300 Mg.,,120.00,ACTIVO,3,18
+148,Clopidogrel,Caja con 14 Tabletas de 75 Mg.,,417.00,ACTIVO,2,18
+149,Clopidogrel,Caja con 28 Tabletas de 75 Mg.,,196.00,ACTIVO,2,18
+150,Cloramfeni Ofteno,Caja con Frasco Gotero con 15 Ml. Solución 5 Mg./ml.,5 mg / 1 mL,154.00,ACTIVO,10,34
+151,Clorfenamina Compuesta,Caja con 10 Tabletas de 500 Mg./25 Mg./5 Mg./4 Mg.,,30.00,ACTIVO,16,18
+152,Clorfenamina Compuesta,Caja con 24 Tabletas de 500 Mg.,,47.00,ACTIVO,16,18
+153,Co-diovan,Caja con 14 Tabletas de 160 Mg./12.5 Mg.,"80 mg/12.5mg, 160mg/12.5mg, 160mg/25mg, 320mg/12.5mg y 320mg/25mg",790.00,ACTIVO,2,40
+154,Co-diovan,Caja con 30 Tabletas de 160 Mg./12.5 Mg.,"80 mg/12.5mg, 160mg/12.5mg, 160mg/25mg, 320mg/12.5mg y 320mg/25mg",1398.00,ACTIVO,2,40
+155,Combivent,Caja con 10 Ampolletas de 2.5 Ml. 0.5 Mg./2.5 Mg. Solución,Ampolleta: (0.5 mg / 2.5 mg) / 2.5 mL; Cartucho: (1.68 mg / 8.77 mg) / 1 mL,538.00,ACTIVO,10,10
+156,Combivent. Respimat,Caja con Cartucho 4.5 Ml. y Dispositivo Dosificador 1.68 Mg./8.77 Mg./1 Ml.,,1201.50,ACTIVO,10,18
+157,Competact,Caja con 14 Tabletas de 15 Mg./850 Mg.,,845.50,ACTIVO,10,18
+158,Contac,Caja con 12 Tabletas. Ultra,,50.00,ACTIVO,10,18
+159,Controlip,Caja con 30 Cápsulas de 160 Mg.,,1458.00,ACTIVO,10,18
+160,Crestor,Caja con 30 Tabletas de 10 Mg.,"5 mg, 10 mg, 20 mg y 40 mg",1699.00,ACTIVO,10,7
+161,Crestor,Caja con 30 Tabletas de 20 Mg.,"5 mg, 10 mg, 20 mg y 40 mg",2350.00,ACTIVO,10,7
+162,Cymbalta,Caja con 28 Cápsulas de 60 Mg. Liberación Retardada,30 mg y 60 mg,2348.00,ACTIVO,10,14
+163,Cymbalta,Caja con 7 Cápsulas de 30 Mg. Liberación Retardada,30 mg y 60 mg,610.00,ACTIVO,10,14
+164,Cytotec,Caja con 28 Tabletas de 200 Mcg.,200 mcg,3998.00,ACTIVO,8,42
+165,Daflon,Caja con 18 Tabletas de 750 Mg.,,332.00,ACTIVO,10,18
+166,Daflon,Caja con 20 Tabletas de 500 Mg.,,688.00,ACTIVO,10,18
+167,Dagla,Caja con 30 Tabletas de 50 Mg.,50 mg,570.00,ACTIVO,10,59
+168,Dalacin C,Caja con 16 Cápsulas de 300 Mg.,300 mg,667.00,ACTIVO,10,42
+169,Daxon,Caja con 6 Tabletas de 500 Mg.,500 mg,556.00,ACTIVO,5,57
+170,Desenfriol-d,Caja con 12 Tabletas,2 mg / 5 mg / 500 mg,38.00,ACTIVO,10,9
+171,Desenfriol-d,Caja con 24 Tabletas,2 mg / 5 mg / 500 mg,66.50,ACTIVO,10,9
+172,Desenfriol-ito,Caja con 24 Tabletas. Plus,0.50 mg / 80 mg / 1 mL,68.00,ACTIVO,10,9
+173,Desloratadina,Caja con 10 Tabletas de 5 Mg.,,90.00,ACTIVO,10,18
+174,Dexabion,Caja con 2 Ampolletas No. 1 de 1 Ml. y 2 Ampolletas No. 2 de 2 Ml. Solución Inyectable,5 m g / 4 m g / 3 0 m g /100 mg / 100 mg,309.75,ACTIVO,10,43
+175,Dexametasona,Caja con 1 Ampolleta de 2 Ml. Solución Inyectable de 8 Mg./2 Ml.,,25.00,ACTIVO,4,18
+176,Dexivant,Caja con Blister de 14 Cápsulas de 60 Mg. Liberación Retardada,30 mg y 60 mg,928.00,ACTIVO,7,59
+177,Dextrometorfano Guaifenesina,Frasco con 120 Ml. Solución Adulto,,42.00,ACTIVO,10,18
+178,Diabion,Caja con 30 Cápsulas,,250.00,ACTIVO,10,18
+179,Diane,Caja con 21 Tabletas,2 mg / 0.035 mg,678.00,ACTIVO,10,9
+180,Diclofenaco,Caja con 20 Grageas o Tabletas de 100 Mg. Liberación Prolongada,,42.95,ACTIVO,14,18
+181,"Diclofenaco. Vitaminas B1, B6 y B12",Caja o Frasco con 30 Grageas,,57.90,ACTIVO,10,18
+182,"Diclofenaco. Vitaminas B1, B6 y B13",Caja con 3 Ampolletas No. 1 de 1 Ml. y 3 Ampolletas No. 2 de 2 Ml . Solución Inyectable de 75 Mg./100 Mg./1 Mg.,,92.00,ACTIVO,10,18
+183,Dicloxacilina,Caja con 12 Cápsulas de 500 Mg.,,64.90,ACTIVO,5,18
+184,Difenidol,Caja con 30 Tabletas de 25 Mg.,,34.00,ACTIVO,16,18
+185,Dimegan-d,Caja con 10 Cápsulas de 5 Mg./20 Mg. Liberación Prolongada,20 mg / 5 mg,436.50,ACTIVO,10,33
+186,Dimenhidrinato,Caja con 12 Cápsulas de 50 Mg.,,55.00,ACTIVO,16,18
+187,Dimoflax,Caja con 45 Cápsulas,0.5 mg / 200 mg,1048.00,ACTIVO,10,26
+188,Diovan,Caja con 30 Comprimidos de 80 Mg.,"40 mg, 80 mg, 160 mg y 320 mg",1098.00,ACTIVO,2,40
+189,Diprospan,Caja con Una Jeringa 1 Ml. Hypak. Suspensión Inyectable,5 mg / 2 mg / 1 mL,678.00,ACTIVO,10,56
+190,Dolac,Caja con 10 Cápsulas de 10 Mg.,10 mg,146.00,ACTIVO,1,57
+191,Dolo-neurobión,Caja con 3 Jeringas Prellenadas Doble Cámara con 3 Ml. y Agujas Desechables Esterilizadas,0.25mg/50mg/ 50mg/ 50mg,476.00,ACTIVO,10,43
+192,Dolo-neurobión,Caja con Frasco con 30 Tabletas,0.25mg/50mg/ 50mg/ 50mg,282.00,ACTIVO,10,43
+193,Dolo-neurobión Forte,Caja con 1 Jeringa Prellenada Doble Cámara con 3 Ml. y Aguja Desechable Esterilizada,1 mg/50 mg/50 mg/ 50 mg,319.00,ACTIVO,10,43
+194,Dolo-neurobión Forte,Caja con Frasco con 30 Tabletas,1 mg/50 mg/50 mg/ 50 mg,486.00,ACTIVO,10,43
+195,Dolocartigen,Caja con 20 Cápsulas de 50 Mg./15 Mg.,50 mg / 15 mg,1720.00,ACTIVO,10,49
+196,Dolocartigen,Caja con 30 Cápsulas de 50 Mg./15 Mg.,50 mg / 15 mg,1818.00,ACTIVO,10,49
+197,Dorixina Forte,Caja con 10 Comprimidos de 250 Mg.,,460.00,ACTIVO,10,18
+198,Dorixina Relax,Caja con 20 Comprimidos de 125/5 Mg.,,669.00,ACTIVO,10,18
+199,Efexor Xr,Caja con 20 Cápsulas de 75 Mg. Liberación Prolongada,"37.5 mg, 75 mg y 150 mg",1582.50,ACTIVO,10,42
+200,Elatec,Caja con 30 Tabletas de 500 Mg.,,790.00,ACTIVO,10,18
+201,Electrolitos Orales,Frasco con 500 Ml. Suero Rehidratante Sabor Manzana,,22.00,ACTIVO,20,18
+202,Elequine,Caja con 5 Tabletas de 750 Mg.,500 mg y 750 mg,1158.00,ACTIVO,10,27
+203,Elequine,Caja con 7 Tabletas de 500 Mg.,500 mg y 750 mg,1067.00,ACTIVO,10,27
+204,Enaladil,Caja con 30 Comprimidos de 10 Mg. (1+1 Promoción Dos Cajas),,954.50,ACTIVO,10,18
+205,Enalapril,Caja con 30 Tabletas de 10 Mg.,,44.00,ACTIVO,10,18
+206,Enterogermina,Caja con 20 Ampolletas con 5 Ml. Suspensión 2 Billones Ufc Ingerible,,499.00,ACTIVO,10,18
+207,Espaven,Frasco Gotero con 30 Ml. Pediátrico,40 mg / 50 mg,453.00,ACTIVO,10,30
+208,Espironolactona,Caja con 20 Tabletas de 25 Mg.,,59.90,ACTIVO,11,18
+209,Eutirox 100,Caja con 50 Tabletas de 100 Mcg.,,450.00,ACTIVO,10,18
+210,Evista,Caja con 28 Tabletas,60 mg,1998.00,ACTIVO,10,14
+211,Evra,"Caja con 3 Parches, 6.00 Mg/0.60 Mg.",0.600 mg / 6.0 mg,498.00,ACTIVO,10,20
+212,Exforge,Caja con 28 Comprimidos de 5 Mg./160 Mg.,5 mg / 80 mg; 5 mg / 160 mg; 5 mg / 320 mg; 10 mg / 160 mg y 10 mg / 320 mg,1650.00,ACTIVO,10,40
+213,Exforge Hct,Caja con 28 Comprimidos de 5 Mg./160 Mg./12.5 Mg.,5 mg/ 160 mg/ 12.5 mg; 10 mg/160 mg/ 12.5 mg; 5 mg/160 mg/25 mg; 10 mg/160 mg/ 25 mg y 10 mg/320 mg/ 25 mg,1820.00,ACTIVO,10,40
+214,Fabroven,Caja con 30 Cápsulas,,710.00,ACTIVO,10,18
+215,Febrax,Caja con 15 Tabletas de 275 Mg./300 Mg.,275mg / 300mg,225.00,ACTIVO,10,57
+216,Ferranina Fol,Caja con 30 Tabletas o Grageas de 100 Mg./800 Mcg.,,538.00,ACTIVO,10,18
+217,Finasterida,Caja con 30 Tabletas o Grageas de 5 Mg.,,267.50,ACTIVO,15,18
+218,Flanax,Caja con 12 Tabletas de 550 Mg. Recubiertas,275 mg y 550 mg,246.60,ACTIVO,10,9
+219,Fluconazol,Caja con 1 Cápsula de 150 Mg.,,47.50,ACTIVO,5,18
+220,Fluoxetina,Caja con 14 Tabletas de 20 Mg.,,71.00,ACTIVO,18,18
+221,Fosamax Plus,Caja con 4 Comprimidos de 70 Mg./2800 Ui,70 mg / 2800 UI y 70mg / 5600 UI,1690.00,ACTIVO,8,56
+222,Fosamax Plus,Caja con 4 Comprimidos de 70 Mg./5600 Ui,70 mg / 2800 UI y 70mg / 5600 UI,2120.00,ACTIVO,8,56
+223,Fosfocil,Caja con 12 Cápsulas de 500 Mg.,500 mg,497.50,ACTIVO,10,33
+224,Fosfocil,Caja con Frasco Ámpula y Ampolleta 1 G. Im. Solución Inyectable,0 . 5 g / 2 m L y 1g / 4mL,370.00,ACTIVO,10,33
+225,Furosemida,Caja con 20 Tabletas de 40 Mg.,,25.00,ACTIVO,11,18
+226,Gabapentina,Caja con 15 Cápsulas de 300 Mg.,,120.00,ACTIVO,13,18
+227,Gabapentina,Caja con 30 Cápsulas de 300 Mg.,,155.00,ACTIVO,13,18
+228,Galvus Met,Caja con 60 Comprimidos Recubiertos de 50 Mg./850 Mg.,"50 mg / 500 mg, 50mg / 850mg y 50mg / 1000mg",1450.00,ACTIVO,4,40
+229,Gasa,Caja con 10 Piezas (10x10 Cm.). Absorbente Estéril,,28.90,ACTIVO,9,18
+230,Gasa,Caja con 10 Piezas (10x10 Cm.). Absorbente Estéril. Premium,,32.50,ACTIVO,9,35
+231,Gasa,Caja con 10 Sobres (10x10 Cm.). Absorbente Estéril,,31.50,ACTIVO,10,61
+232,Gasa,Caja con 12 Piezas (10x10 Cm.). Absorbente Estéril,,26.00,ACTIVO,9,38
+233,Gavindo N,Caja con 30 Cápsulas de 300 Mg./100 Mg./0.200 Mg.,,1350.00,ACTIVO,10,18
+234,Genoprazol,Caja con Frasco con 14 Cápsulas de 20 Mg.,,59.00,ACTIVO,10,18
+235,Genoprazol,Caja con Frasco con 21 Cápsulas de 20 Mg.,,113.00,ACTIVO,10,18
+236,Gentamicina,Caja con 1 Ampolleta de 2 Ml. Solución Inyectable 160 Mg./2 Ml.,,35.00,ACTIVO,5,18
+237,Gentamicina,Caja con 5 Ampolletas de 2 Ml. Solución Inyectable 160 Mg./2 Ml.,,110.00,ACTIVO,5,18
+238,Glanique,Caja con 2 Comprimidos de 0.75 Mg.,,60.00,ACTIVO,10,18
+239,Glibenclamida,Caja o Frasco con 50 Tabletas de 5 Mg.,,39.00,ACTIVO,4,18
+240,Glimepirida,Caja con 30 Tabletas de 2 Mg.,,153.50,ACTIVO,10,18
+241,Glimepirida,Caja con 30 Tabletas de 4 Mg.,,174.90,ACTIVO,10,18
+242,Glyvenol,Caja con 20 Cápsulas de 400 Mg.,,252.50,ACTIVO,10,18
+243,Halcion,Caja con 30 Tabletas de 0.250 Mg.,0.125 mg y 0.25 mg,1450.00,ACTIVO,18,42
+244,Her-klin Nf. Shampoo,Caja con Un Frasco con 120 Ml. (incluye Un Peine),,174.00,ACTIVO,9,18
+245,Hidroxocobalamina Tiamina Piridoxina,"Caja con 5 Ampolletas 2 Ml. y 5 Jeringas Desechables con Aguja. Solución Inyectable 10,000 Mcg./100 Mg./50 Mg.",,123.00,ACTIVO,10,18
+246,Histiacil Nf,Frasco con 150 Ml. Jarabe Adulto,(225 mg / 225 mg) / 100 mL y (150 mg / 113 mg) / 100 mL,144.00,ACTIVO,10,55
+247,Humalog Mix 25,Caja con 2 Cartuchos con 3.0 Ml. Suspensión 100 Ui/ml. Inyectable,,988.00,ACTIVO,10,18
+248,Humulin N. Insulina Humana,Frasco Ámpula 10 Ml. Suspensión 100 Ui /ml. Inyectable,,740.00,ACTIVO,10,18
+249,Humylub Ofteno,Caja con Frasco Gotero con 15 Ml. Solución 1.8 Mg./1 Mg./ml.,,542.50,ACTIVO,10,18
+250,Ibuprofeno,Caja con 10 Cápsulas de 400 Mg.,,49.90,ACTIVO,1,18
+251,Ibuprofeno,Caja con 20 Tabletas de 400 Mg.,,75.00,ACTIVO,1,18
+252,Ibuprofeno,Frasco con 120 Ml. y Vaso Dosificador de 20 Ml. Suspensión 2 G./100 Ml.,,59.00,ACTIVO,1,18
+253,Imodium,Caja con 12 Tabletas de 2 Mg.,2 mg,249.00,ACTIVO,10,27
+254,Isodine Bucofaringeo,Frasco con 120 Ml. Solución Antiséptica Bucofaríngea,,183.50,ACTIVO,10,18
+255,Itraconazol,Caja o Frasco con 15 Cápsulas de 100 Mg.,,105.00,ACTIVO,5,18
+256,Janumet,Caja con 56 Comprimidos de 50 Mg./500 Mg.,50 mg / 500 mg; 50 mg / 850 mg y 50 mg / 1000 mg,1938.00,ACTIVO,4,36
+257,Janumet,Caja con 56 Comprimidos de 50 Mg./850 Mg.,50 mg / 500 mg; 50 mg / 850 mg y 50 mg / 1000 mg,1760.00,ACTIVO,4,36
+258,Januvia,Caja con 28 Comprimidos de 100 Mg.,25 mg; 50 mg y 100mg,1600.00,ACTIVO,4,36
+259,Kank-a,Blister con Frasco de 9.7 Ml. (incluye Aplicador),,282.00,ACTIVO,9,18
+260,Keflex,Caja con 12 Tabletas de 500 Mg.,500 mg y 1000 mg,930.00,ACTIVO,10,15
+261,Keflex,Caja con 21 Tabletas de 500 Mg.,500 mg y 1000 mg,1330.00,ACTIVO,10,15
+262,Keflex Pediátrico,Frasco con Polvo y Cucharita Dosificadora 100 Ml. Hecha la Mezcla Suspensión 125 Mg.,125 mg / 5 mL,686.00,ACTIVO,10,15
+263,Keppra,Caja con 60 Tabletas de 500 Mg.,500 mg y 1 g,3300.00,ACTIVO,13,45
+264,Ketoconazol,Caja con 10 Tabletas de 200 Mg.,,48.00,ACTIVO,5,18
+265,Ketoconazol,Caja con Tubo con 40 Gr. Crema 2%,,43.50,ACTIVO,5,18
+266,Ketorolaco,Caja con 10 Tabletas de 10 Mg.,,24.00,ACTIVO,1,18
+267,Ketorolaco,Caja con 4 Tabletas de 30 Mg. Subliguales,,58.00,ACTIVO,1,18
+268,Krytan Tek Ofteno,Caja con Frasco Gotero con 5 Ml. Solución 20 Mg./5 Mg./2 Mg./ml.,,970.00,ACTIVO,10,18
+269,Lactacyd,Botella 200 Ml. Floral. Shampoo Íntimo de Uso Diario. Fémina,,79.34,ACTIVO,9,18
+270,Lactacyd,Botella 220 Ml. Floral. Shampoo Íntimo de Uso Diario. Fresh,,78.00,ACTIVO,9,18
+271,Lagricel Ofteno,Caja con 4 Sobres Conteniendo Cada Uno 5 Ampolletas Aplicadoras con 0.5 Ml. C/u. Solución 4 Mg./ml.,,649.00,ACTIVO,10,18
+272,Lamisil,Caja con Tubo 30 Gr. Crema,1 g / 100 g,135.00,ACTIVO,10,40
+273,Lamotrigina,Caja con 28 Tabletas de 100 Mg. Masticables Y/o Dispersables,,198.00,ACTIVO,13,18
+274,Lantus. Insulina Glargina,Caja con 1 Frasco Ámpula con 10 Ml. de Solución Inyectable 100 Ui/3.64 Mg.,,2398.00,ACTIVO,10,18
+275,Levitra,Caja con 1 Tableta de 20 Mg.,"5 mg, 10 mg y 20 mg",453.00,ACTIVO,10,9
+276,Levitra,Caja con 4 Tabletas de 10 Mg.,"5 mg, 10 mg y 20 mg",1039.00,ACTIVO,10,9
+277,Levitra,Caja con 4 Tabletas de 20 Mg.,"5 mg, 10 mg y 20 mg",1778.00,ACTIVO,10,9
+278,Levofloxacino,Caja con 7 Tabletas de 500 Mg.,,109.90,ACTIVO,5,18
+279,Levonorgestrel,Caja con 2 Tabletas de 0.75 Mg.,,80.25,ACTIVO,17,18
+280,Lexapro,Caja con 14 Tabletas de 10 Mg.,"5 mg, 10 mg y 20 mg",961.00,ACTIVO,10,25
+281,Lexapro,Caja con 28 Tabletas de 10 Mg.,"5 mg, 10 mg y 20 mg",1820.00,ACTIVO,10,25
+282,Lexapro,Caja con 28 Tabletas de 20 Mg.,"5 mg, 10 mg y 20 mg",3790.00,ACTIVO,10,25
+283,Libertrim Sii,Caja con 24 Comprimidos de 200 Mg./75 Mg.,100 mg / 37.5 mg y 200 mg / 75 mg,678.00,ACTIVO,10,44
+284,Lincocin,Caja con 6 Jeringas Prellenadas 600 Mg. /2 Ml.,3 0 0 m g / m L y 600 mg / 2 mL,839.00,ACTIVO,10,42
+285,Lincomicina,Caja con 6 Ampolletas de 2 Ml. Solución Inyectable de 600 Mg./2 Ml.,,122.00,ACTIVO,10,18
+286,Lipitor,2 Cajas con 30 Tabletas de 10 Mg. C/u,"10 mg, 20 mg, 40 mg y 80 mg",1869.00,ACTIVO,10,42
+287,Lipitor,2 Cajas con 30 Tabletas de 20 Mg. C/u,"10 mg, 20 mg, 40 mg y 80 mg",2770.00,ACTIVO,10,42
+288,Lisinopril,Frasco con 28 Tabletas de 10 Mg.,,76.00,ACTIVO,10,18
+289,Livial,Caja con 30 Tabletas de 2.5 Mg.,2.5 mg,1148.00,ACTIVO,8,56
+290,Lopid,Caja con 14 Tabletas de 600 Mg.,600 mg y 900 mg,994.00,ACTIVO,10,42
+291,Loratadina,Caja con 10 Tabletas de 10 Mg.,,22.00,ACTIVO,6,18
+292,Loratadina Betametasona,Caja con 10 Tabletas de 5.0 Mg./0.25 Mg.,,70.00,ACTIVO,10,18
+293,Losartan Hidroclorotiazida,Caja con 15 Comprimidos de 100 Mg./12.5 Mg.,,100.00,ACTIVO,10,18
+294,Losartán,Caja con 15 Comprimidos o Grageas de 50 Mg.,,38.75,ACTIVO,2,18
+295,Losartán,Caja con 30 Tabletas de 50 Mg.,,69.00,ACTIVO,2,18
+296,Losec A-20,Caja con 14 Cápsulas de 20 Mg.,,108.50,ACTIVO,10,18
+297,Lyrica,Caja con 14 Cápsulas de 75 Mg.,"25 mg, 50 mg, 75 mg, 150 mg y 300 mg",850.00,ACTIVO,13,42
+298,Lyrica,Caja con 28 Cápsulas de 150 Mg.,"25 mg, 50 mg, 75 mg, 150 mg y 300 mg",1407.00,ACTIVO,13,42
+299,Lyrica,Caja con 28 Cápsulas de 75 Mg.,"25 mg, 50 mg, 75 mg, 150 mg y 300 mg",1348.00,ACTIVO,13,42
+300,Macrodantina,Caja con 40 Cápsulas de 100 Mg.,50 mg y 100 mg,1438.00,ACTIVO,10,10
+301,Materna,Frasco con 30 Tabletas,,476.55,ACTIVO,10,18
+302,Medicasp Shampoo,Caja con Frasco con 130 Ml. 1%,,153.00,ACTIVO,9,18
+303,Meloxicam,Caja con 14 Tabletas de 15 Mg.,,43.00,ACTIVO,19,18
+304,Metamizol Sodico,Caja con 10 Tabletas 500 Mg.,,14.00,ACTIVO,1,18
+305,Metformina,Caja o Frasco con 30 Tabletas de 850 Mg.,,50.00,ACTIVO,4,18
+306,Metformina-glibenclamida,Caja con 60 Tabletas de 500 Mg./5 Mg.,,72.00,ACTIVO,10,18
+307,Meticorten,Caja con 30 Tabletas de 5 Mg.,"5 mg, 20 mg y 50 mg",558.00,ACTIVO,4,5
+308,Metoprolol,Caja o Frasco con 20 Tabletas de 100 Mg.,,30.00,ACTIVO,2,18
+309,Micardis,Caja con 14 Tabletas de 40 Mg.,40 mg y 80 mg,925.00,ACTIVO,2,10
+310,Micardis,Caja con 28 Tabletas de 40 Mg.,40 mg y 80 mg,1248.00,ACTIVO,2,10
+311,Micardis,Caja con 28 Tabletas de 80 Mg.,40 mg y 80 mg,1598.00,ACTIVO,2,10
+312,Micardis Plus,Caja con 14 Tabletas de 80 Mg./12.5 Mg.,"40 mg/12.5 mg, 80 mg/12.5 mg y 80 mg/25 mg",1194.60,ACTIVO,2,10
+313,Micardis Plus,Caja con 28 Tabletas de 80 Mg./12.5 Mg.,"40 mg/12.5 mg, 80 mg/12.5 mg y 80 mg/25 mg",1728.00,ACTIVO,2,10
+314,Miconazol,Caja con Tubo con 20 Gr. Crema,,20.00,ACTIVO,3,18
+315,Mictasol,2 Cajas con 8 Comprimidos de 400 Mg./100 Mg. C/u,100 mg / 400 mg,473.00,ACTIVO,10,4
+316,Misoprostol,Caja con 28 Tabletas de 200 Mcg.,,698.00,ACTIVO,8,18
+317,Montelukast,Caja o Frasco con 20 Tabletas de 10 Mg. Recubiertas,,278.00,ACTIVO,12,18
+318,Motrin,Caja con Frasco con 120 Ml. con Vaso Dosificador con Pipeta Dosificadora. Infantil (sabor Frutas),"400 mg, 600 mg y 800mg",219.00,ACTIVO,1,28
+319,Mucosolvan,Caja con Frasco con 120 Ml. y Vaso Dosificador. Solución de 300 Mg./100 Ml.,"300 mg / 100 mL, 600 mg / 100 mL y 750 mg / 100 mL",173.00,ACTIVO,10,12
+320,Naproxeno,Caja con 12 Tabletas de 550 Mg.,,38.00,ACTIVO,19,18
+321,Naproxeno,Caja con 20 Tabletas de 500 Mg.,,50.00,ACTIVO,19,18
+322,"Naproxeno Sodico, Paracetamol",Caja con Frasco con 15 Tabletas de 275 Mg./300 Mg.,,40.00,ACTIVO,10,18
+323,Neo Melubrina,Caja con 10 Tabletas de 500 Mg.,500 mg,92.00,ACTIVO,1,55
+324,Neuralin,Caja con Una Ampolleta No. 1 y Una Ampolleta No. 2,,151.00,ACTIVO,10,18
+325,Nexium,Caja con 28 Sobres de 10 Mg. (granulado Pediátrico),"2.5 mg, 5 mg y 10 mg",1137.00,ACTIVO,7,7
+326,Nexium-mups,Caja con 14 Tabletas de 20 Mg.,20 mg y 40 mg,670.00,ACTIVO,7,7
+327,Nexium-mups,Caja con 14 Tabletas de 40 Mg.,20 mg y 40 mg,928.00,ACTIVO,7,7
+328,Next. Tabs,Caja con 10 Tabletas,,42.00,ACTIVO,10,18
+329,Nikzon,Caja con Envase con 90 Tabletas. Masticables,,489.00,ACTIVO,10,18
+330,Nimesulida,Caja con 10 Tabletas de 100 Mg.,,84.00,ACTIVO,10,18
+331,Nitazoxanida,Caja con 6 Tabletas o Cápsulas de 500 Mg.,,100.00,ACTIVO,5,18
+332,Nitrofurantoina,Caja con 40 Cápsulas de 100 Mg.,,90.90,ACTIVO,5,18
+333,Nootropil,Caja con 30 Tabletas de 800 Mg.,800 mg y 1200 mg,694.00,ACTIVO,10,45
+334,Norvas,Caja con 30 Tabletas de 5 Mg.,5 mg y 10 mg,929.00,ACTIVO,10,42
+335,Novotiral,Caja con 50 Tabletas de 100 Mcg./20 Mcg.,100 mcg / 20 mcg,880.00,ACTIVO,10,37
+336,Novovartalon,Caja con 30 Sobres con Polvo,1500 mg / 15 mg,1515.00,ACTIVO,10,4
+337,Núcleo C.m.p. Forte,Caja con 30 Cápsulas de 5 Mg./3 Mg.,,498.00,ACTIVO,10,18
+338,Olanzapina,Caja con 14 Tabletas de 10 Mg.,,110.00,ACTIVO,18,18
+339,Omeprazol,Caja con 14 Cápsulas de 20 Mg.,,32.25,ACTIVO,10,18
+340,Omeprazol,Caja con 30 Cápsulas de 20 Mg.,,55.00,ACTIVO,10,18
+341,Orlistat,Caja con 30 Cápsulas de 120 Mg.,,310.00,ACTIVO,10,18
+342,Orlistat,Caja con 60 Cápsulas de 120 Mg.,,540.00,ACTIVO,10,18
+343,Oroxadin,Caja con 30 Cápsulas de 100 Mg.,100 mg,1650.00,ACTIVO,4,55
+344,Panoto-s,Caja y Frasco con 100 Ml. con Vaso Graduado. Jarabe,,263.00,ACTIVO,10,18
+345,Pantoprazol,Caja con 14 Tabletas o Grageas de 40 Mg.,,106.50,ACTIVO,10,18
+346,Pantozol,Caja con 14 Tabletas de 40 Mg.,40mg,998.00,ACTIVO,10,59
+347,Paracetamol,Caja con 20 Tabletas de 500 Mg.,,29.00,ACTIVO,1,18
+348,Paracetamol,Caja con Frasco con 30 Ml. 100 Mg./ml. Solución Gotas,,44.00,ACTIVO,1,18
+349,Paracetamol/cafeina,Caja con 20 Tabletas de 500 Mg./50 Mg.,,44.00,ACTIVO,10,18
+350,Paroxetina,Caja con 10 Tabletas de 20 Mg.,,104.00,ACTIVO,18,18
+351,Patanol,Caja con Frasco Gotero con 2.5 Ml. 0.2% Solución,1 mg / mL y 2 mg / mL,1198.00,ACTIVO,10,40
+352,Paxil,Caja con 20 Tabletas de 20 Mg.,20 mg,1359.00,ACTIVO,10,21
+353,Pedyalite. Sr-45. Electrolitos Orales,Frasco con 500 Ml. Sabor Fresa,,32.50,ACTIVO,9,18
+354,Pemix,Caja con 25 Tabletas de 1 Mg.,1 mg,640.00,ACTIVO,10,26
+355,Pentrexyl,Caja con 28 Tabletas de 500 Mg.,,293.50,ACTIVO,10,18
+356,Pharmaton. con Gingeng G115,Caja con 2 Frascos con 30 Cápsulas C/u,,147.00,ACTIVO,10,18
+357,Pharmaton. con Gingeng G115,Caja con Frasco con 100 Cápsulas,,405.00,ACTIVO,10,18
+358,Piascledine 300,Caja con 15 Cápsulas,,850.00,ACTIVO,10,18
+359,Picot. Sal de Uvas,Caja con 10 Sobres,,55.00,ACTIVO,10,18
+360,Plantaben,Caja con 30 Sobres de 5 Gr. C/u. Polvo Efervescente. Sabor Naranja,,418.00,ACTIVO,10,18
+361,Plantago Psyllium,Polvo con 400 Gr. de 49.70 G. Sabor Natural,,170.00,ACTIVO,7,18
+362,Plaquenil,Caja con 20 Tabletas de 200 Mg.,200 mg,1040.00,ACTIVO,10,53
+363,Plavix,Caja con 28 Tabletas de 75 Mg.,75 mg y 300 mg,2400.00,ACTIVO,10,55
+364,Pomada de la Campana,Envase 75 Gr. Suavizante,,55.00,ACTIVO,9,18
+365,Posipen,Caja con 12 Cápsulas de 500 Mg.,250 mg y 500 mg,490.00,ACTIVO,10,23
+366,Postday,Caja con 2 Comprimidos de 0.75 Mg.,,80.00,ACTIVO,10,18
+367,Pravastatina,Caja con 30 Tabletas de 10 Mg.,,62.00,ACTIVO,4,18
+368,Prevefem Complex,Caja con 30 Tabletas,,344.00,ACTIVO,10,18
+369,Pristiq,Caja con 28 Tabletas de 50 Mg. Liberación Prolongada,50 mg y 100 mg,1830.00,ACTIVO,10,42
+370,Prodolina,Caja con 10 Tabletas de 500 Mg.,,83.00,ACTIVO,10,18
+371,Pulmicort,Caja con 5 Ampolletas de 2 Ml. 0.250 Mg./ml. Suspensión para Nebulización,"0 . 2 5 0 m g / 2 m L , 0.500 mg / 2 mL y",547.00,ACTIVO,7,7
+372,Pulmonarom,Caja con 10 Ampolletas de 3 Ml.,,820.00,ACTIVO,10,18
+373,Qg5,Caja con 30 Tabletas,,245.00,ACTIVO,10,18
+374,Quadriderm Nf,Caja con Tubo con 30 Gr.,,538.00,ACTIVO,10,18
+375,Redotex,Caja con Frasco con 30 Cápsulas,,1256.50,ACTIVO,10,18
+376,Redoxon,Caja con Tubo con 10 Tabletas de 1 Gr. Efervescentes (naranja),1 g / 10 mL,109.00,ACTIVO,10,9
+377,Redoxon. Forte,Caja con 10 Comprimidos de 2 Gr. Efervescentes,2 g,177.00,ACTIVO,10,9
+378,Redustat,Caja con 60 Cápsulas de 60 Mg.,,607.00,ACTIVO,10,18
+379,Refresh Tears,Caja con Frasco Gotero de 15 Ml.,,898.00,ACTIVO,10,18
+380,Rinelon,Caja con 1 Frasco Nebulizador con 18 Gr. y Válvula Dosificadora. 0.05 % Spray Nasal,500 mg / 1 g,1291.50,ACTIVO,10,56
+381,Riopan,Caja con 20 Sobres de 10 Ml. Gel,1 g / 8 g / 100 mL,285.54,ACTIVO,10,59
+382,Riopan,Caja con Frasco con 250 Ml. Gel,1 g / 8 g / 100 mL,333.25,ACTIVO,10,59
+383,Rivotril,Caja con 100 Comprimidos de 2 Mg.,0.5 mg y 2 mg,1600.00,ACTIVO,13,17
+384,Rivotril,Caja con 30 Comprimidos de 2 Mg.,0.5 mg y 2 mg,794.00,ACTIVO,13,17
+385,Rivotril. Gotas,Caja con Frasco con Gotero y Pipeta con 10 Ml. 2.5 Mg./ml.,,420.00,ACTIVO,10,18
+386,Rocephin Im,Caja con Frasco Ámpula con Polvo y Una Ampolleta con Diluyente 1 Gr.,,619.00,ACTIVO,10,18
+387,Salbutamol,Caja con 200 Dosis de 100 Mcg. Suspensión en Aerosol 20 Mg.,,79.90,ACTIVO,12,18
+388,Secotex Ocas,Caja con 30 Tabletas de 0.4 Mg.,,2055.00,ACTIVO,10,18
+389,Sedalmerck,Caja con 20 Tabletas,50 mg / 5 mg / 500 mg,117.00,ACTIVO,13,43
+390,Seloken Zok,Caja con 30 Tabletas de 95 Mg. Liberación Prolongada,"23.75 mg, 47.5 mg, 95 mg y 190 mg",898.00,ACTIVO,10,6
+391,Selopres Zok,Caja con 20 Tabletas de 95 Mg./12.5 Mg. Liberación Prolongada,95 mg / 12.5 mg,825.00,ACTIVO,10,6
+392,Senosidos A-b,Caja con 10 Tabletas de 187 Mg.,,52.00,ACTIVO,7,18
+393,Senosidos A-b,Caja con 20 Tabletas de 8.6 Mg.,,40.00,ACTIVO,7,18
+394,Sensibit,Caja con 12 Tabletas. Sensibit D Nf,,61.90,ACTIVO,10,18
+395,Serc,Caja con 30 Tabletas de 24 Mg.,"8 mg, 16 mg y 24 mg",970.00,ACTIVO,10,2
+396,Seretide Diskus,Caja con Dispositivo Inhalador con 60 Dosis. 50 Μg./250 Μg.,"50 mcg/100 mcg, 50 mcg/250 mcg y 50 mcg /500 mcg",1248.00,ACTIVO,10,21
+397,Sermion,Caja con 20 Tabletas de 30 Mg.,10 mg y 30 mg,964.00,ACTIVO,10,42
+398,Sertralina,Caja con 14 Tabletas de 50 Mg.,,120.00,ACTIVO,18,18
+399,Severin N.f.,Caja con 10 Tabletas de 100 Mg.,,111.19,ACTIVO,10,18
+400,Sies,Caja con 20 Cápsulas de 200 Mg.,200 mg,580.00,ACTIVO,10,33
+401,Sildenafil,Caja con 1 Tableta de 100 Mg.,,32.00,ACTIVO,11,18
+402,Silka Medic,Caja con Tubo con 30 Gr. Gel 1%,,135.00,ACTIVO,10,18
+403,Simvastatina,Caja con 14 Tabletas de 10 Mg.,,84.00,ACTIVO,4,18
+404,Sinergix,Caja con 10 Tabletas de 25 Mg./10 Mg.,10 mg / 25 mg,1159.80,ACTIVO,10,49
+405,Singulair,Caja con 20 Comprimidos de 10 Mg. Recubiertos,10 mg,700.98,ACTIVO,10,56
+406,Singulair,Caja con 20 Tabletas de 5 Mg. Masticables,4 mg y 5 mg,643.00,ACTIVO,10,56
+407,Sinuberase,Caja con 48 Comprimidos,,251.00,ACTIVO,10,18
+408,Sirdalud,Caja con 20 Tabletas de 2 Mg.,2 mg,556.00,ACTIVO,10,52
+409,Sistema Gb. Solución Alopecia,Caja con Frasco de 60 Ml. y Atomizador,,600.00,ACTIVO,9,18
+410,Somazina,Caja con 20 Comprimidos de 500 Mg. Recubiertos,500 mg,1098.00,ACTIVO,10,19
+411,Sterimar,Caja con Envase de 100 Ml.,,221.10,ACTIVO,9,18
+412,Stugeron Forte,Caja con 60 Tabletas de 75 Mg.,75 mg,1366.00,ACTIVO,16,27
+413,Subsalicilato de Bismuto,Caja con 24 Tabletas de 262 Mg. Masticables,,80.00,ACTIVO,10,18
+414,Suerox. 0 Azúcar,Botella de 630 Ml. Sabor Manzana,,22.00,ACTIVO,9,18
+415,Suerox. 0 Azúcar,Botella de 630 Ml. Sabor Mora Azul con Yerbabuena,,22.00,ACTIVO,9,18
+416,Sufrexal Combi,Caja con 10 Óvulos,36 mg / 500 mg / 100 mg,1016.00,ACTIVO,10,27
+417,Suplemento Alimenticio,Botella 237 Ml. Sabor Chocolate,,71.00,ACTIVO,9,24
+418,Suplemento Alimenticio,Botella 237 Ml. Sabor Fresa,,65.00,ACTIVO,9,16
+419,Supradol,Caja con 4 Tabletas de 30 Mg. Sublinguales,2 g / 100 g,123.00,ACTIVO,10,31
+420,Systane,Caja con Frasco Gotero con 15 Ml.,,788.00,ACTIVO,10,18
+421,Tabcin,Caja con 12 Cápsulas. Active,324mg / 8mg / 2mg; 500mg / 8mg / 2mg y 338mg / 7.8mg / 2mg,78.00,ACTIVO,1,9
+422,Tabcin,Caja con 12 Cápsulas. Noche,324mg / 8mg / 2mg; 500mg / 8mg / 2mg y 338mg / 7.8mg / 2mg,79.00,ACTIVO,1,9
+423,Tabcin,Caja con 12 Tabletas. Efervescente,324mg / 8mg / 2mg; 500mg / 8mg / 2mg y 338mg / 7.8mg / 2mg,52.00,ACTIVO,1,9
+424,Tabcin 500,Caja con 12 Tabletas. Efervescente,,63.00,ACTIVO,10,18
+425,Tacex Im,"Caja con Frasco Ámpula, Una Ampolleta con Diluyente. Una Jeringa Estéril de 5 Ml. de Plástico con Aguja",,388.48,ACTIVO,10,18
+426,Tafil,Caja con 90 Tabletas de 0.50 Mg.,"0.25 mg, 0.5 mg, 1 mg y 2 mg",1300.00,ACTIVO,18,50
+427,Tafirol Flex,Caja con 30 Tabletas de 300 Mg./250 Mg.,300 mg / 250 mg,911.50,ACTIVO,1,4
+428,Tamsulosina,Caja con 20 Cápsulas de 0.4 Mg.,,150.00,ACTIVO,11,18
+429,Tecta,Caja con 14 Tabletas de 40 Mg. con Capa Entérica,20 mg y 40 mg,938.00,ACTIVO,10,59
+430,Telmisartan,Caja con 28 Tabletas de 40 Mg.,,249.00,ACTIVO,2,18
+431,Telmisartan,Caja con 28 Tabletas de 80 Mg.,,250.00,ACTIVO,2,18
+432,Tempra,Caja con 12 Tabletas. 24 Hrs.,80 mg y 150 mg,79.75,ACTIVO,1,48
+433,Tempra,Caja con 20 Tabletas de 500 Mg.,80 mg y 150 mg,128.00,ACTIVO,1,48
+434,Tempra,Caja con 24 Tabletas. 24 Hrs.,80 mg y 150 mg,143.00,ACTIVO,1,48
+435,Tempra,Caja con Frasco con 30 Ml. y Gotero Integrado. Solución Pediátrica Gotas 100 Mg./ml. Recién Nacidos Hasta 36 Meses. Sabor Uva,3.2 g / 100 mL,217.50,ACTIVO,1,48
+436,Tenoretic,Caja con 28 Tabletas de 50 Mg./12.5 Mg.,50 mg/12.5 mg y 100 mg/25 mg,457.00,ACTIVO,10,32
+437,Tenormin,Caja con 28 Tabletas de 50 Mg.,50 mg y 100 mg,458.00,ACTIVO,10,32
+438,Terbinafina,Caja con 28 Tabletas o Comprimidos de 250 Mg.,,359.00,ACTIVO,5,18
+439,Terbinafina,Caja con 7 Tabletas o Comprimidos de 250 Mg.,,359.00,ACTIVO,5,18
+440,Terbinafina,Caja con Tubo con 15 Gr. 1% 1gr./10 Mg.,,65.00,ACTIVO,5,18
+441,Terramicina,Caja con 16 Cápsulas de 500 Mg.,500 mg,309.00,ACTIVO,10,42
+442,Terramicina,Caja con 24 Tabletas de 125 Mg.,500 mg,209.00,ACTIVO,10,42
+443,Theraflu,Caja con 6 Sobres. Sabor Limón,650 mg / 20 mg / 10 mg,159.00,ACTIVO,1,22
+444,Tiaminal B12,Caja con Frasco Ámpula de 10 Ml. y Cinco Jeringas de 3 Ml. Esterilizadas Desechables. 50 000,,474.00,ACTIVO,10,18
+445,Topiramato,Caja con Frasco con 20 Tabletas de 25 Mg.,,123.97,ACTIVO,13,18
+446,Tramacet,Caja con 20 Tabletas de 37.5 Mg./325 Mg.,325 mg / 37.5 mg y 162.5 mg / 18.75 mg,764.00,ACTIVO,1,27
+447,Tramadol,Caja con 10 Cápsulas de 50 Mg.,,90.00,ACTIVO,1,18
+448,Tramadol,Caja con 10 Tabletas de 100 Mg.,,93.00,ACTIVO,1,18
+449,Tramadol,Caja con Frasco Gotero con 10 Ml. Solución 100 Mg./ml.,,119.00,ACTIVO,1,18
+450,Travatan,Caja con Frasco Gotero con 2.5 Ml. Solución 0.004%,0.03 mg / mL y 0.04 mg / mL,1430.00,ACTIVO,14,40
+451,Trayenta,Caja con 30 Tabletas de 5 Mg.,5 mg,2328.00,ACTIVO,4,8
+452,Treda,Caja con 20 Tabletas,280 mg /129 mg / 30 mg,210.90,ACTIVO,10,23
+453,Trental,Caja con 30 Tabletas de 400 Mg. Liberación Prolongada,,890.00,ACTIVO,10,18
+454,Trexen Duo,Caja con 7 Óvulos de 100/400 Mg.,,523.00,ACTIVO,10,18
+455,Trimetoprima Sulfametoxazol,Frasco con 120 Ml. y Vaso Dosificador. Suspensión 800 Mg./4000 Mg./100 Ml.,,56.00,ACTIVO,5,18
+456,Tylex 750,Caja con 20 Tabletas de 750 Mg.,750 mg,338.00,ACTIVO,1,27
+457,Ulsen,2 Cajas con 14 Cápsulas de 20 Mg. C/u,,498.00,ACTIVO,10,18
+458,Ulsen Pcs,Caja con 14 Cápsulas de 40 Mg.,40 mg,519.00,ACTIVO,10,33
+459,Unesia,Caja con Tubo con 20 Gr. 1 Gr./100 Gr.,,149.00,ACTIVO,10,18
+460,Uniclar,Caja con 1 Frasco Nebulizador con 18 Gr. y Valvula Dosificadora. 140 Nebulizaciones. Spray Nasal 0.05 %,,842.00,ACTIVO,10,18
+461,Unival,Caja con 40 Tabletas de 1 Gr.,1062.50 mg,460.00,ACTIVO,7,33
+462,Vagitrol -v,Caja con 10 Óvulos,"0.5 mg / 500 mg / 100,000 UI",524.00,ACTIVO,10,23
+463,Variton,Caja con 20 Tabletas de 450 Mg./50 Mg.,450 mg / 50 mg,738.00,ACTIVO,10,12
+464,Vartalon Compositum,Caja con 30 Sobres de Polvo de 1500/1200 Mg.,1200 mg / 1500 mg,1366.50,ACTIVO,10,4
+465,Vasculflow,Caja con 30 Tabletas de 250 Mg./225 Mg./25 Mg.,225 mg/250 mg/ 25 mg,900.00,ACTIVO,10,49
+466,Venalot Depot,Caja con 30 Tabletas de 180 Mg./30 Mg.,30 mg / 180 mg,698.00,ACTIVO,10,15
+467,Venda Elástica,Caja 1 Pieza. (10 Cm. X 5 M.),,105.00,ACTIVO,9,35
+468,Venda Elástica,Paquete 1 Pieza (15 Cm. X 5 M.). Premium,,32.90,ACTIVO,9,35
+469,Venda Elástica,Paquete 1 Pieza (30 Cm. X 5 M.),,33.90,ACTIVO,9,18
+470,Venda Elástica,Paquete 1 Pieza (30 Cm. X 5 M.). Premium,,62.00,ACTIVO,9,35
+471,Venditas Adhesivas,Caja con 10 Piezas. Transpiel. o Banditas Adhesivas,,29.00,ACTIVO,9,11
+472,Venditas Adhesivas,Caja con 20 Piezas. Básicas,,38.90,ACTIVO,9,1
+473,Venditas Adhesivas,Caja con 20 Piezas. Básicas. (plásticas),,37.00,ACTIVO,9,1
+474,Venlafaxina,Caja con 20 Cápsulas de 75 Mg. Liberación Prolongada,,275.00,ACTIVO,18,18
+475,Vermox Plus,Caja con 2 Tabletas de 300 Mg./150 Mg.,300 mg / 150 mg,153.00,ACTIVO,5,27
+476,Viagra,Caja con 1 Tableta de 100 Mg.,50 mg y 100 mg,291.00,ACTIVO,10,42
+477,Viagra,Caja con 4 Tabletas de 100 Mg.,50 mg y 100 mg,990.00,ACTIVO,10,42
+478,Vick Vaporub,Frasco con 50 Gr. Ungüento,,145.00,ACTIVO,10,18
+479,Vick Vaporub,Lata con 12 Gr. Ungüento,,41.00,ACTIVO,10,18
+480,Vitacilina,Caja con Tubo con 28 Gr. Crema,,52.00,ACTIVO,10,18
+481,Vytorin 10/20,Caja con 28 Comprimidos de 10 Mg./20 Mg.,,1917.50,ACTIVO,10,18
+482,Xatral-od,Caja con 28 Tabletas de 10 Mg. Liberación Prolongada,10 mg,2890.00,ACTIVO,10,55
+483,Xl-3,Caja con 10 Tabletas,,51.00,ACTIVO,10,18
+484,Xl-3,Caja con 24 Tabletas. Vr,,118.00,ACTIVO,10,18
+485,Yasmin,Caja con 21 Comprimidos,3 mg / 0.02 mg; 3 mg / 0.03mg,595.00,ACTIVO,10,9
+486,Yasmin 24/4,Caja con 28 Comprimidos,,628.50,ACTIVO,10,18
+487,Zactos,Caja con 7 Tabletas de 15 Mg.,,443.00,ACTIVO,10,18
+488,Zinnat,Caja con 10 Tabletas de 500 Mg.,250 mg y 500 mg,864.00,ACTIVO,10,52
+489,Zintrepid,Caja con 28 Comprimidos de 10 Mg./20 Mg.,10mg/10mg; 10 mg/20 mg; 10 mg/40 mg y 10 mg/80 mg,2217.00,ACTIVO,4,56
+490,Zofilip,Caja con 30 Tabletas de 200 Mg./20 Mg.,,935.50,ACTIVO,10,18

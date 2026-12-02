@@ -1,0 +1,25 @@
+=== consulta: leer si, escribir no
+--- [farmacia_consulta] SELECT count(*) FROM producto;
+    490
+--- [farmacia_consulta] INSERT INTO categoria (nombre) VALUES ('X');
+    ERROR:  permission denied for table categoria
+--- [farmacia_consulta] UPDATE producto SET precioventa = 1 WHERE id = 1;
+    ERROR:  permission denied for table producto
+--- [farmacia_consulta] DELETE FROM venta WHERE id = 1;
+    ERROR:  permission denied for table venta
+=== app: leer todo, escribir solo ventas/compras/lotes
+--- [farmacia_app] SELECT count(*) FROM otro_producto;
+    45
+--- [farmacia_app] BEGIN; INSERT INTO venta (subtotal, total) VALUES (10, 10) RETURNING id; ROLLBACK;
+    1004
+--- [farmacia_app] UPDATE lote SET disponibles = disponibles WHERE producto_id = 1;
+--- [farmacia_app] UPDATE producto SET precioventa = 1 WHERE id = 1;
+    ERROR:  permission denied for table producto
+--- [farmacia_app] INSERT INTO fabricante (nombre) VALUES ('Lab X');
+    ERROR:  permission denied for table fabricante
+--- [farmacia_app] DELETE FROM venta WHERE id = 1;
+    ERROR:  permission denied for table venta
+--- [farmacia_app] DROP TABLE venta;
+    ERROR:  must be owner of table venta
+=== admin: todo (se usa una transaccion que se deshace)
+--- [farmacia_admin] BEGIN; INSERT INTO categoria (nombre) VALUES ('Prueba admin'); DELETE FROM categoria WHERE nombre = 'Prueba admin'; ROLLBACK;
