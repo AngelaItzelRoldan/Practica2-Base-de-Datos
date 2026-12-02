@@ -1,0 +1,112 @@
+[
+  {
+    "id": "01",
+    "pregunta": "¿Qué productos cuestan al menos 100 pesos?",
+    "algebra": "σ precioventa ≥ 100 (producto)"
+  },
+  {
+    "id": "02",
+    "pregunta": "¿Qué presentaciones distintas se comercializan?",
+    "algebra": "π presentacion (producto)"
+  },
+  {
+    "id": "03",
+    "pregunta": "¿Qué productos activos cuestan menos de 100 pesos?",
+    "algebra": "π id, nombre (σ estado = 'ACTIVO' ∧ precioventa < 100 (producto))"
+  },
+  {
+    "id": "04",
+    "pregunta": "¿Qué productos aparecen en compras o ventas?",
+    "algebra": "(π producto_id (detalle_compra)) ∪ (π producto_id (detalle_venta))"
+  },
+  {
+    "id": "05",
+    "pregunta": "¿Qué productos se compraron y no se vendieron?",
+    "algebra": "(π producto_id (detalle_compra)) - (π producto_id (detalle_venta))"
+  },
+  {
+    "id": "06",
+    "pregunta": "¿Qué productos aparecen tanto en compras como en ventas?",
+    "algebra": "(π producto_id (detalle_compra)) ∩ (π producto_id (detalle_venta))"
+  },
+  {
+    "id": "07",
+    "pregunta": "¿Cuáles son todas las parejas posibles de categoría y fabricante?",
+    "algebra": "(ρ cat ← id (π id (categoria))) ⨯ (ρ fab ← id (π id (fabricante)))"
+  },
+  {
+    "id": "08",
+    "pregunta": "¿Qué principios activos corresponden a los productos registrados?",
+    "algebra": "(ρ producto_id ← id (π id, nombre (producto))) ⨝ (π producto_id, principioactivo (medicamento))"
+  },
+  {
+    "id": "09",
+    "pregunta": "¿Qué productos tienen un precio de catálogo mayor que el precio registrado en alguna venta del mismo producto?",
+    "algebra": "π producto.id (producto ⨝ producto.id = detalle_venta.producto_id ∧ producto.precioventa > detalle_venta.preciounitario detalle_venta)"
+  },
+  {
+    "id": "10",
+    "pregunta": "¿Qué fabricantes tienen productos y cuáles aún no tienen ninguno?",
+    "algebra": "π fabricante_id, producto_id ((ρ fabricante_id ← id (π id (fabricante))) ⟕ (ρ producto_id ← id (π id, fabricante_id (producto))))"
+  },
+  {
+    "id": "11",
+    "pregunta": "¿Cuántos productos hay por categoría?",
+    "algebra": "γ categoria_id; count(id) → productos (producto)"
+  },
+  {
+    "id": "12",
+    "pregunta": "¿Cuántas unidades se vendieron de cada producto con movimientos?",
+    "algebra": "γ producto_id; sum(cantidad) → unidades (detalle_venta)"
+  },
+  {
+    "id": "13",
+    "pregunta": "¿Qué compras incluyeron todos los productos que requieren receta?",
+    "algebra": "(π compra_id, producto_id (detalle_compra)) ÷ (π producto_id (σ requierereceta = true (medicamento)))"
+  },
+  {
+    "id": "14",
+    "pregunta": "¿Qué productos aparecen en el catálogo aunque no tengan lotes? Muestra cada lote si existe.",
+    "algebra": "π id, numerolote ((π id (producto)) ⟕ id = producto_id (π producto_id, numerolote (lote)))"
+  },
+  {
+    "id": "15",
+    "pregunta": "¿Qué fabricantes surten productos de más de 150 pesos?",
+    "algebra": "π fabricante_id (σ precioventa > 150 (producto))"
+  },
+  {
+    "id": "16",
+    "pregunta": "¿Cuántas unidades disponibles reúne cada producto con lotes?",
+    "algebra": "γ producto_id; sum(disponibles) → existencia (lote)"
+  },
+  {
+    "id": "17",
+    "pregunta": "¿Qué categorías hay, incluso si aún no tienen un producto registrado?",
+    "algebra": "π cat, articulo ((ρ cat ← id (π id (categoria))) ⟕ cat = categoria_id (ρ articulo ← id (π id, categoria_id (producto))))"
+  },
+  {
+    "id": "18",
+    "pregunta": "¿Cuál es el mayor precio vigente de un producto activo por fabricante?",
+    "algebra": "γ fabricante_id; max(precioventa) → maximo (σ estado = 'ACTIVO' (producto))"
+  },
+  {
+    "id": "19",
+    "pregunta": "¿Qué compras recibieron artículos de higiene, curación u otros productos del subtipo otro_producto?",
+    "algebra": "π compra_id (detalle_compra ⨝ (π producto_id (otro_producto)))"
+  },
+  {
+    "id": "20",
+    "pregunta": "¿Qué ventas incluyen todos los artículos de la primera compra (compra 1)?",
+    "algebra": "(π venta_id, producto_id (detalle_venta)) ÷ (π producto_id (σ compra_id = 1 (detalle_compra)))"
+  },
+  {
+    "id": "21",
+    "pregunta": "¿Qué productos se compraron a menos de 50 pesos por unidad?",
+    "algebra": "π producto_id (σ preciounitario < 50 (detalle_compra))"
+  },
+  {
+    "id": "22",
+    "pregunta": "¿Cuántas ventas completadas hay por método de pago?",
+    "algebra": "γ metodopago; count(id) → operaciones (σ estado = 'COMPLETADA' (venta))"
+  }
+]
