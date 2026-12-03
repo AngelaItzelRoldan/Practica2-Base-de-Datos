@@ -1,0 +1,1 @@
+WITH b AS (SELECT anio,bimestre,sum(consumo_total) AS total FROM fact_consumo_agua JOIN dim_tiempo USING(id_tiempo) GROUP BY anio,bimestre) SELECT anio,bimestre,round(total,2) AS consumo,round(sum(total) OVER (PARTITION BY anio ORDER BY bimestre),2) AS acumulado FROM b ORDER BY anio,bimestre;

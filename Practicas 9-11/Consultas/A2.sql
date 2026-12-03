@@ -1,0 +1,1 @@
+WITH a AS (SELECT alcaldia,sum(consumo_total) AS total FROM fact_consumo_agua JOIN dim_ubicacion USING(id_ubicacion) GROUP BY alcaldia) SELECT alcaldia,round(total,2) AS consumo,dense_rank() OVER (ORDER BY total DESC) AS puesto FROM a ORDER BY puesto,alcaldia;
