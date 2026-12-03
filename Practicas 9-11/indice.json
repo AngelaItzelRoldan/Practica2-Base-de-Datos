@@ -1,0 +1,222 @@
+[
+  {
+    "code": "01",
+    "preg": "¿Qué presentaciones se manejan por categoría?",
+    "nota": "Cada pareja categoría y presentación aparece una sola vez."
+  },
+  {
+    "code": "02",
+    "preg": "¿Qué estados y métodos de pago se registraron?",
+    "nota": "La combinación de estado y método se cuenta una vez aunque se repita en tickets."
+  },
+  {
+    "code": "03",
+    "preg": "¿Qué artículos empiezan por C?",
+    "nota": "Se contrasta la inicial del nombre con C."
+  },
+  {
+    "code": "04",
+    "preg": "¿Cuáles cuestan entre 40 y 80 pesos?",
+    "nota": "Los dos extremos del intervalo están incluidos."
+  },
+  {
+    "code": "05",
+    "preg": "¿Qué artículos de las categorías 1 y 2 carecen de contenido declarado?",
+    "nota": "Deben cumplirse simultáneamente el filtro de categoría y la ausencia de contenido."
+  },
+  {
+    "code": "06",
+    "preg": "¿Cuántos productos tienen contenido registrado y cuál es el precio promedio?",
+    "nota": "COUNT(*) considera las 490 filas. COUNT(contenido) ignora NULL, igual que AVG en su argumento."
+  },
+  {
+    "code": "07",
+    "preg": "¿Cuál es la suma, mínimo y máximo de unidades disponibles por lote en el inventario global?",
+    "nota": "Los tres agregados omiten valores nulos. El mínimo no supera el máximo."
+  },
+  {
+    "code": "08",
+    "preg": "¿Qué categorías tienen al menos tres artículos activos?",
+    "nota": "WHERE descarta inactivos antes de agrupar. HAVING exige tres o más por grupo."
+  },
+  {
+    "code": "09",
+    "preg": "¿Qué métodos acumulan más de 300 pesos en ventas completadas?",
+    "nota": "Se excluyen ventas sin completar antes de sumar y se filtran sumas mayores de 300."
+  },
+  {
+    "code": "10",
+    "preg": "¿Qué productos tienen varios lotes disponibles?",
+    "nota": "Solo cuentan lotes con saldo positivo y se descartan grupos de un lote."
+  },
+  {
+    "code": "11",
+    "preg": "¿Qué artículos son medicamentos y cuál es su principio activo?",
+    "nota": "La clave del subtipo da exactamente una fila por cada uno de los 445 medicamentos."
+  },
+  {
+    "code": "12",
+    "preg": "¿Cuántos artículos registra cada fabricante, incluidos los que tienen cero?",
+    "nota": "LEFT JOIN conserva los 61 fabricantes. COUNT(p.id) vale cero sin coincidencias."
+  },
+  {
+    "code": "13",
+    "preg": "¿Qué pares de artículos comparten categoría?",
+    "nota": "Para n productos por categoría se obtienen n(n−1)/2 parejas sin invertirlas."
+  },
+  {
+    "code": "14",
+    "preg": "¿Qué productos vendió caja y en qué fecha?",
+    "nota": "Las dos claves foráneas conservan las 2311 líneas de venta."
+  },
+  {
+    "code": "15",
+    "preg": "¿Qué productos se adquirieron o vendieron?",
+    "nota": "UNION elimina las repeticiones de ambas listas."
+  },
+  {
+    "code": "16",
+    "preg": "¿Qué productos comprados carecen de ventas?",
+    "nota": "Se eliminan todos los identificadores presentes en ventas."
+  },
+  {
+    "code": "17",
+    "preg": "¿Qué artículos cuestan más que la media?",
+    "nota": "El umbral es la media sin redondear de la consulta 06."
+  },
+  {
+    "code": "18",
+    "preg": "¿Cuáles requieren receta?",
+    "nota": "Se cotejan los identificadores con la marca verdadera de medicamento."
+  },
+  {
+    "code": "19",
+    "preg": "¿Qué artículos cuestan más que todos los de categoría 1?",
+    "nota": "La categoría 1 contiene precios no nulos. Superarlos todos equivale a superar su máximo."
+  },
+  {
+    "code": "20",
+    "preg": "¿Cuál es la media de unidades disponibles por producto con lotes?",
+    "nota": "La suma de unidades se divide entre el número de artículos con lote."
+  },
+  {
+    "code": "21",
+    "preg": "¿Cuántas categorías tienen cada tamaño de catálogo representado?",
+    "nota": "La suma de cada tamaño por su frecuencia debe dar 490."
+  },
+  {
+    "code": "22",
+    "preg": "¿Qué productos figuran en alguna compra con más de una unidad?",
+    "nota": "EXISTS exige una línea de más de una unidad para el mismo producto."
+  },
+  {
+    "code": "23",
+    "preg": "¿Qué categorías siguen sin productos?",
+    "nota": "Un identificador de categoría presente en producto queda excluido."
+  },
+  {
+    "code": "24",
+    "preg": "¿Qué compras con detalle incluyen todos los productos con receta?",
+    "nota": "Se comprueba si falta algún medicamento requerido en cada compra. Véase T5."
+  },
+  {
+    "code": "25",
+    "preg": "¿Qué artículos tienen una existencia total superior a diez?",
+    "nota": "Se suman todos los lotes antes de aplicar el umbral de diez."
+  },
+  {
+    "code": "26",
+    "preg": "¿Cómo se ordenan los artículos por precio dentro de su categoría?",
+    "nota": "Los empates comparten puesto y el rango se reinicia por categoría."
+  },
+  {
+    "code": "27",
+    "preg": "¿Cuánto se había vendido al cierre de cada operación?",
+    "nota": "El último acumulado equivale a la suma de ventas completadas. El ID desempata fechas."
+  },
+  {
+    "code": "28",
+    "preg": "¿Qué productos se venden por debajo del precio de catálogo?",
+    "nota": "{ p.id | producto(p) and exists d (detalle_venta(d) and d.producto_id = p.id and d.preciounitario < p.precioventa) }"
+  },
+  {
+    "code": "29",
+    "preg": "¿Qué compras superaron mil pesos?",
+    "nota": "π id (σ total > 1000 (compra))"
+  },
+  {
+    "code": "30",
+    "preg": "¿Qué lotes conservan exactamente nueve unidades?",
+    "nota": "π producto_id, numerolote (σ disponibles = 9 (lote))"
+  },
+  {
+    "code": "31",
+    "preg": "¿Qué fabricantes suministran al menos un producto de 200 pesos o más?",
+    "nota": "{ f.id | fabricante(f) and exists p (producto(p) and p.fabricante_id = f.id and p.precioventa >= 200) }"
+  },
+  {
+    "code": "32",
+    "preg": "¿Qué ventas se pagaron en efectivo?",
+    "nota": "π id (σ metodopago = 'EFECTIVO' (venta))"
+  },
+  {
+    "code": "33",
+    "preg": "¿Qué productos cuestan menos de 25 pesos?",
+    "nota": "π id, nombre (σ precioventa < 25 (producto))"
+  },
+  {
+    "code": "34",
+    "preg": "¿Qué compras contienen el artículo 12?",
+    "nota": "{ c.id | compra(c) and exists d (detalle_compra(d) and d.compra_id = c.id and d.producto_id = 12) }"
+  },
+  {
+    "code": "35",
+    "preg": "¿Qué ventas superan 70 pesos?",
+    "nota": "π id, total (σ total > 70 (venta))"
+  },
+  {
+    "code": "36",
+    "preg": "¿Qué productos pertenecen a la categoría 6?",
+    "nota": "π id, nombre (σ categoria_id = 6 (producto))"
+  },
+  {
+    "code": "T1",
+    "preg": "¿Qué artículos cuestan 180 pesos o más?",
+    "nota": "{ p.id | producto(p) and p.precioventa >= 180 }"
+  },
+  {
+    "code": "T2",
+    "preg": "¿Qué productos tienen un lote con nueve unidades?",
+    "nota": "{ p.id | producto(p) and exists l (lote(l) and l.producto_id = p.id and l.disponibles = 9) }"
+  },
+  {
+    "code": "T3",
+    "preg": "¿Qué fabricantes no tienen productos?",
+    "nota": "{ f.id | fabricante(f) and not exists p (producto(p) and p.fabricante_id = f.id) }"
+  },
+  {
+    "code": "T4",
+    "preg": "¿Qué ventas se pagaron con tarjeta?",
+    "nota": "{ v.id | venta(v) and v.metodopago = 'TARJETA' }"
+  },
+  {
+    "code": "T5",
+    "preg": "¿Qué compras con detalle incluyen todos los productos con receta?",
+    "nota": "{ d.compra_id | detalle_compra(d) and not exists m (medicamento(m) and m.requierereceta = true and not exists x (detalle_compra(x) and x.compra_id = d.compra_id and x.producto_id = m.producto_id)) }"
+  },
+  {
+    "code": "A1",
+    "preg": "¿Cuánto se consumió por bimestre y cuál fue el acumulado?",
+    "nota": ""
+  },
+  {
+    "code": "A2",
+    "preg": "¿Qué alcaldías registraron más consumo?",
+    "nota": ""
+  },
+  {
+    "code": "A3",
+    "preg": "¿Cuántas mediciones hay por nivel de desarrollo?",
+    "nota": ""
+  }
+]
