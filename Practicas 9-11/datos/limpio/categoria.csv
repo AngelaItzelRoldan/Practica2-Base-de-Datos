@@ -1,0 +1,21 @@
+id,nombre,descripcion,estado
+1,Analgesia,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+2,Cardiología,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+3,Dermatología,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+4,Endocrinología y Metabolismo,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+5,Enfermedades Infecciosas y Parasitarias,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+6,Enfermedades Inmunoalérgicas,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+7,Gastroenterología,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+8,Gineco-obstetricia,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+9,Material de curación y otros,"Productos de PROFECO que no son medicamentos (material de curación, antisépticos, suplementos)",ACTIVO
+10,Medicamento sin grupo terapéutico,Medicamentos que no se ubicaron en el Cuadro Básico 2017,ACTIVO
+11,Nefrología y Urología,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+12,Neumología,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+13,Neurología,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+14,Oftalmología,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+15,Oncología,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+16,Otorrinolaringología,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+17,Planificación Familiar,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+18,Psiquiatría,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+19,Reumatología y Traumatología,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
+20,Soluciones Electrolíticas y Sustitutos del Plasma,Grupo terapéutico del Cuadro Básico 2017,ACTIVO
