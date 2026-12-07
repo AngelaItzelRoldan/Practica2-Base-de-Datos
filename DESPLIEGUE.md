@@ -18,18 +18,24 @@
 
 ## 2. Subir a la nube (PostgreSQL en Neon/Supabase + Web en Render)
 
-### Paso A: Base de datos en la nube (Neon)
-1. Crea una cuenta gratuita en [Neon](https://neon.tech) y crea un proyecto PostgreSQL.
-2. Copia tu `DATABASE_URL` (asegúrate de que termine con `?sslmode=require`).
-3. Si tus datos están en tu Docker local y quieres pasarlos completos a Neon:
-   ```powershell
-   # Exportar esquema y datos desde tu PostgreSQL local (ajusta usuario/puerto si cambiaron)
-   docker exec -t practica1 pg_dump -U postgres -d postgres --no-owner --no-acl -f /tmp/backup.sql
-   docker cp practica1:/tmp/backup.sql backup.sql
-   # Importar en Neon (NUNCA subas backup.sql a Git)
-   psql "TU_DATABASE_URL_DE_NEON" -f backup.sql
+### Paso A: Base de datos en la nube (Supabase)
+1. Crea una cuenta gratuita en [Supabase](https://supabase.com) y crea un proyecto PostgreSQL.
+2. Ve a **Project Settings → Database** y copia la `DATABASE_URL` con puerto `6543` (connection pooler). Agrégale `?sslmode=require` al final.
+3. Si tus datos están en tu Docker local y quieres pasarlos completos a Supabase:
+   ```bash
+   # Exportar esquema y datos desde tu PostgreSQL local
+   docker exec practica1 pg_dump -U postgres -d farmacia --no-owner --no-acl > backup.sql
+   # Importar en Supabase (NUNCA subas backup.sql a Git)
+   psql "TU_DATABASE_URL_DE_SUPABASE" -f backup.sql
    ```
-   *(O ejecuta `esquema.sql` / `practica4/poblar/cargar.sql` directamente contra Neon).*
+4. Verifica en el **SQL Editor** de Supabase que los datos llegaron:
+   ```sql
+   SELECT
+     (SELECT COUNT(*) FROM producto)    AS productos,
+     (SELECT COUNT(*) FROM medicamento) AS medicamentos,
+     (SELECT COUNT(*) FROM fabricante)  AS fabricantes;
+   ```
+   Debes ver 490, 445 y 61 respectivamente.
 
 ### Paso B: Backend + Frontend en Render
 1. Sube tus cambios a GitHub (verifica con `git status` que **no** exista ningún `.env` ni `backup.sql`).
@@ -37,7 +43,7 @@
    - **Build Command:** `pip install -r requirements.txt`
    - **Start Command:** `uvicorn backend.main:app --host 0.0.0.0 --port $PORT`
 3. En **Environment Variables** de Render agrega:
-   - `DATABASE_URL` = tu cadena de Neon (`postgresql://...?sslmode=require`)
+   `DATABASE_URL` = tu cadena de Supabase con puerto 6543 (`postgresql://postgres:PASSWORD@db.xxxx.supabase.co:6543/postgres?sslmode=require`)
    - `ENVIRONMENT` = `production`
    - `WRITE_ACCESS_KEY` = *(opcional: una clave para el profesor si quieres restringir quién inserta registros)*
 4. Render te dará un enlace HTTPS público (ej. `https://farmacontrol-web.onrender.com`) que sirve la interfaz y la API juntas.
