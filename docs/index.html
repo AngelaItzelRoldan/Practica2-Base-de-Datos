@@ -27,8 +27,8 @@
         </nav>
 
         <div class="sidebar-bottom">
-          <span class="sidebar-status-dot" aria-hidden="true"></span>
-          <span>Datos de demostración</span>
+          <span class="sidebar-status-dot" id="db-status-dot" aria-hidden="true"></span>
+          <span id="db-status-text">Conectando a PostgreSQL...</span>
         </div>
       </aside>
 
@@ -58,7 +58,7 @@
               </article>
               <article class="summary-card">
                 <div class="summary-icon violet-icon" aria-hidden="true">↗</div>
-                <div><p>Ventas registradas</p><strong id="metric-sales">—</strong><small>En el historial de ejemplo</small></div>
+                <div><p>Ventas registradas</p><strong id="metric-sales">—</strong><small>Registradas en PostgreSQL</small></div>
                 <span class="summary-corner" aria-hidden="true">⌁</span>
               </article>
             </div>
@@ -82,7 +82,7 @@
             </div>
             <div class="surface-card table-card">
               <div class="table-toolbar"><label class="search-box"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Buscar producto, principio activo o fabricante" autocomplete="off"></label><label class="filter-select"><span class="sr-only">Filtrar por categoría</span><select id="category-filter"><option value="">Todas las categorías</option></select></label></div>
-              <div class="table-wrap"><table class="products-table"><thead><tr><th>Producto</th><th>Principio activo</th><th>Presentación</th><th>Concentración</th><th>Contenido</th><th>Categoría</th><th>Fabricante</th><th>Precio</th><th>Receta</th><th>Estado</th></tr></thead><tbody id="products-table"></tbody></table></div>
+              <div class="table-wrap"><table class="products-table"><thead><tr><th>Producto</th><th>Principio activo / Tipo</th><th>Presentación</th><th>Concentración / Unidad</th><th>Contenido</th><th>Categoría</th><th>Fabricante</th><th>Precio</th><th>Receta</th><th>Estado</th></tr></thead><tbody id="products-table"></tbody></table></div>
               <div class="table-footer" id="products-count"></div>
             </div>
           </section>
@@ -125,10 +125,10 @@
 
     <dialog class="form-dialog" id="entry-dialog" aria-labelledby="dialog-title">
       <form method="dialog" id="entry-form">
-        <div class="dialog-heading"><div><p class="eyebrow">FORMULARIO DE EJEMPLO</p><h2 id="dialog-title">Nuevo registro</h2></div><button class="close-button" type="button" id="close-dialog" aria-label="Cerrar">×</button></div>
+        <div class="dialog-heading"><div><p class="eyebrow">BASE DE DATOS POSTGRESQL</p><h2 id="dialog-title">Nuevo registro</h2></div><button class="close-button" type="button" id="close-dialog" aria-label="Cerrar">×</button></div>
         <div class="dialog-fields" id="dialog-fields"></div>
-        <p class="demo-note">Formulario de demostración. Los datos no se guardan.</p>
-        <div class="dialog-actions"><button class="button button-secondary" type="button" id="cancel-dialog">Cancelar</button><button class="button button-primary" type="submit">Guardar (demo)</button></div>
+        <p class="demo-note" id="dialog-feedback">Los datos se validan y guardan directamente en PostgreSQL.</p>
+        <div class="dialog-actions"><button class="button button-secondary" type="button" id="cancel-dialog">Cancelar</button><button class="button button-primary" type="submit" id="submit-dialog">Guardar</button></div>
       </form>
     </dialog>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
