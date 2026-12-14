@@ -1,0 +1,75 @@
+=== E14 INSERT que resuelve el caso "el renglon ya existe": se vuelve a registrar un fabricante que ya esta (nombre UNIQUE)
+BEGIN
+ id |                   nombre                    | correo 
+----+---------------------------------------------+--------
+  2 | ABBOTT LABORATORIES DE MÉXICO, S.A. DE C.V. | 
+(1 row)
+
+--- sin ON CONFLICT: error
+psql:/tmp/z/practica5/sql/edicion-de-valores-parte3.sql:8: ERROR:  duplicate key value violates unique constraint "uq_fabricante_nombre"
+DETAIL:  Key (nombre)=(ABBOTT LABORATORIES DE MÉXICO, S.A. DE C.V.) already exists.
+ROLLBACK
+BEGIN
+--- ON CONFLICT DO NOTHING: se ignora el duplicado
+INSERT 0 0
+--- ON CONFLICT DO UPDATE: el renglon existente se actualiza con el dato nuevo
+ id |                   nombre                    |          correo          
+----+---------------------------------------------+--------------------------
+  2 | ABBOTT LABORATORIES DE MÉXICO, S.A. DE C.V. | contacto@laboratorio.com
+(1 row)
+
+INSERT 0 1
+ fabricantes_con_ese_nombre 
+----------------------------
+                          1
+(1 row)
+
+ROLLBACK
+=== E15 Venta en tres tablas: venta + lineas + descuento de stock, con SAVEPOINT, reversion parcial y COMMIT
+ ventas_antes 
+--------------
+         1000
+(1 row)
+
+BEGIN
+INSERT 0 1
+INSERT 0 1
+UPDATE 1
+SAVEPOINT
+INSERT 0 1
+--- el cliente se arrepiente del segundo producto: reversion parcial
+ROLLBACK
+ venta_id | producto_id | cantidad 
+----------+-------------+----------
+     1003 |           2 |        2
+(1 row)
+
+COMMIT
+--- despues del COMMIT la venta queda en la base
+ ventas_despues | stock_del_lote | stock_antes 
+----------------+----------------+-------------
+           1001 |             78 |          80
+(1 row)
+
+--- limpieza para dejar los datos como estaban
+DELETE 1
+UPDATE 1
+=== E16 Transaccion que falla a la mitad por violar una restriccion: la base queda como estaba
+ ventas_antes | lineas_antes | stock_antes 
+--------------+--------------+-------------
+         1000 |         2311 |          80
+(1 row)
+
+BEGIN
+INSERT 0 1
+INSERT 0 1
+psql:/tmp/z/practica5/sql/edicion-de-valores-parte3.sql:46: ERROR:  new row for relation "lote" violates check constraint "ck_lote_cantidades"
+DETAIL:  Failing row contains (2, L2604-2-2138, null, 2025-12-24, 2028-02-14, 89, -999920, DISPONIBLE).
+--- todo lo siguiente hasta el ROLLBACK es ignorado por el gestor (transaccion abortada)
+psql:/tmp/z/practica5/sql/edicion-de-valores-parte3.sql:48: ERROR:  current transaction is aborted, commands ignored until end of transaction block
+ROLLBACK
+ ventas_despues | lineas_despues | stock_despues 
+----------------+----------------+---------------
+           1000 |           2311 |            80
+(1 row)
+

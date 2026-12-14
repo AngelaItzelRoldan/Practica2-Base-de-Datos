@@ -1,0 +1,65 @@
+=== E8 INSERT ... SELECT: copiar a una tabla de respaldo los productos de una categoria
+BEGIN
+CREATE TABLE
+INSERT 0 32
+ filas_copiadas 
+----------------
+             32
+(1 row)
+
+ROLLBACK
+=== E9 UPDATE que depende de otra tabla (UPDATE ... FROM): bajar 5 % el precio de los productos de un fabricante
+BEGIN
+ productos | precio_promedio_antes 
+-----------+-----------------------
+       259 |                284.93
+(1 row)
+
+UPDATE 259
+ precio_promedio_despues 
+-------------------------
+                  270.69
+(1 row)
+
+ROLLBACK
+=== E10 UPDATE con CASE: clasificar los lotes segun su caducidad
+BEGIN
+UPDATE 1055
+   estado   | count 
+------------+-------
+ AGOTADO    |   271
+ DISPONIBLE |   784
+(2 rows)
+
+ROLLBACK
+=== E11 DELETE con subconsulta: borrar las compras ANULADAS que no tienen lotes
+BEGIN
+ anuladas_antes 
+----------------
+             18
+(1 row)
+
+DELETE 18
+ anuladas_despues 
+------------------
+                0
+(1 row)
+
+ROLLBACK
+=== E12 Borrado fisico rechazado: un producto con ventas no se puede borrar (RESTRICT)
+psql:/tmp/z/practica5/sql/edicion-de-valores-parte2.sql:35: ERROR:  update or delete on table "producto" violates foreign key constraint "fk_dcompra_producto" on table "detalle_compra"
+DETAIL:  Key (id)=(82) is still referenced from table "detalle_compra".
+=== E13 Borrado logico: en vez de borrar, el producto se marca INACTIVO y conserva su historial
+BEGIN
+ id |    nombre     |  estado  
+----+---------------+----------
+ 82 | Atorvastatina | INACTIVO
+(1 row)
+
+UPDATE 1
+ lineas_de_venta_intactas 
+--------------------------
+                       12
+(1 row)
+
+ROLLBACK

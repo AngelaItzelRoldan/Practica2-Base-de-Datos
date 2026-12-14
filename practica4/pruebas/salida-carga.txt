@@ -1,0 +1,152 @@
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ crear_stg 
+-----------
+ 
+(1 row)
+
+ cargar_tabla 
+--------------
+ 
+(1 row)
+
+ setval 
+--------
+     20
+(1 row)
+
+ setval 
+--------
+     61
+(1 row)
+
+ setval 
+--------
+    490
+(1 row)
+
+ setval 
+--------
+    300
+(1 row)
+
+ setval 
+--------
+   1000
+(1 row)
+
+
+=== Informe de carga ===
+     tabla      | leidas | insertadas | rechazadas 
+----------------+--------+------------+------------
+ categoria      |     20 |         20 |          0
+ fabricante     |     61 |         61 |          0
+ producto       |    490 |        490 |          0
+ medicamento    |    445 |        445 |          0
+ otro_producto  |     45 |         45 |          0
+ compra         |    300 |        300 |          0
+ detalle_compra |   1183 |       1183 |          0
+ lote           |   1055 |       1055 |          0
+ venta          |   1000 |       1000 |          0
+ detalle_venta  |   2311 |       2311 |          0
+(10 rows)
+
+ leidas | insertadas | rechazadas 
+--------+------------+------------
+   6910 |       6910 |          0
+(1 row)
+
+--- Rechazos por restriccion ---
+ tabla | restriccion | filas 
+-------+-------------+-------
+(0 rows)
+
+exit=0

@@ -1,0 +1,446 @@
+producto_id,principioactivo,concentracion,requierereceta
+1,"NORFENILEFRINA, Clorhidrato de",1 g / 100 mL,true
+2,Acarbosa,,false
+3,ACICLOVIR,,true
+4,ACICLOVIR,,true
+5,ÁCIDO FÓLICO,,true
+6,Aclimafel,,false
+7,Adalat Oros,,false
+8,Aderogyl 15,,false
+9,PIDOTIMOD,400 mg / 7 mL y 800 mg / 7 mL,true
+10,FLUCONAZOL / TINIDAZOL,37.5mg / 500mg,true
+11,Afungil,,false
+12,Agrifen,,false
+30,"PINAVERIO, Bromuro de / DIMETICONA",100 mg / 300 mg,true
+31,"PINAVERIO, Bromuro de / DIMETICONA",100 mg / 300 mg,true
+32,"PINAVERIO, Bromuro de / DIMETICONA",100 mg / 300 mg,true
+38,ÁCIDO ACETILSALICÍLICO / BICARBONATO DE SODIO / ÁCIDO CÍTRICO,0.324 g/1.976 g/1.0 g y 0.325 g /1.7 g / 1.0 g,false
+39,ALOPURINOL,,true
+40,ALOPURINOL,,true
+41,"SERTRALINA , Clorhidrato de",50 mg y 100 mg,true
+42,Amantadina Clorfenamina Paracetamol,,false
+43,GLIMEPIRIDA,"1 mg, 2 mg, 4 mg y 6 mg",true
+44,Amaryl M,,false
+45,Ambroxol,,false
+46,Ambroxol Dextrometorfano,,false
+47,Ambroxol Dextrometorfano,,false
+48,Ambroxol Dextrometorfano,,false
+49,Ambroxol Dextrometorfano,,false
+50,Ambroxol Salbutamol,,false
+51,Amikacina,,false
+52,Amikacina,,false
+53,Amlodipino,,false
+54,Amlodipino,,false
+55,Amoxicilina,,false
+56,Amoxicilina,,false
+57,"Amoxicilina, Acido Clavulanico",,false
+58,"Amoxicilina, Acido Clavulanico",,false
+59,"Amoxicilina, Acido Clavulanico",,false
+60,"Amoxicilina, Acido Clavulanico",,false
+61,Amoxiclav. Bid,,false
+62,Ampicilina,,false
+63,Ampliron Duo,,false
+64,Angeliq a,,false
+65,"AMANTADINA, Clorhidrato de / CLORFENAMINA, Maleato de/ PARACETAMOL",50 mg / 3 mg / 300 mg,false
+66,"AMANTADINA, Clorhidrato de / CLORFENAMINA, Maleato de / PARACETAMOL",0.5 g / 0.02 g / 3 g / 100 mL,false
+67,IRBESARTAN,150 mg y 300 mg,true
+68,LEFLUNOMIDA,"10 mg, 20 mg y 100 mg",true
+69,ETORICOXIB,"30 mg, 60 mg, 90 mg, 120 mg",true
+70,ETORICOXIB,"30 mg, 60 mg, 90 mg, 120 mg",true
+71,Artridol,,false
+72,"CLOBENZOREX, Clorhidrato de",30 mg,true
+73,ÁCIDO ACETILSALICÍLICO,500 mg,false
+74,ÁCIDO ACETILSALICÍLICO,500 mg,false
+75,ÁCIDO ACETILSALICÍLICO,100 mg,true
+76,CANDESARTAN CILEXETILO,"8 mg, 16 mg y 32 mg",true
+77,CANDESARTAN CILEXETILO,"8 mg, 16 mg y 32 mg",true
+78,CANDESARTAN CILEXETILO / HIDROCLOROTIAZI DA,16 mg / 12.5 mg y 32 mg / 12.5 mg,true
+79,LORAZEPAM,1 mg y 2mg,true
+80,Atorvastatina,,false
+81,Atorvastatina,,false
+82,Atorvastatina,,false
+83,ÁCIDO CLAVULÁNICO (Clavulanato de potasio) / AMOXICILINA (Trihidratada),125 mg / 875 mg,true
+84,ÁCIDO CLAVULÁNICO (Clavulanato de potasio) / AMOXICILINA (Trihidratada),125 mg / 875 mg,true
+85,FLUTICASONA,27.5 mcg / 50 mcL,true
+86,Avelox 7d,,false
+87,DUTASTERIDA,0.5 mg,true
+88,Azitromicina,,false
+89,SULFAMETOXAZOL /TRIMETOPRIMA,800 mg/160 mg,true
+90,Bedoyecta,,false
+91,Bedoyecta-tri,,false
+92,BENCILPENICILINA PROCAINICA/ BENCILPENICILINA SÓDICA / METAMIZOL SÓDICO MONOHIDRATADO,,true
+93,BENCILPENICILINA PROCAINICA/ BENCILPENICILINA SÓDICA / METAMIZOL SÓDICO MONOHIDRATADO,,true
+94,BENZONATATO,,false
+95,BETAMETASONA,,true
+96,Betametasona/ Clotrimazol/ Gentamicina,,false
+97,Betametasona/ Clotrimazol/ Gentamicina,,false
+98,Bexident Encias,,false
+99,Bezafibrato,,false
+100,Biometrix,,false
+101,Biomics,,false
+102,Blopress Plus,,false
+103,ÁCIDO IBANDRÓNICO (Ibandronato monosódico monohidratado),150 mg,true
+104,Bredelin,,false
+105,Bromuro de Pinaverio,,false
+106,"HIOSCINA, Butilbromuro de / METAMIZOL SÓDICO",10 mg / 250 mg,true
+107,"HIOSCINA, Butilbromuro de / METAMIZOL SÓDICO",10 mg / 250 mg,true
+108,Butilhioscina,,false
+109,Butilhioscina/ Metamizol Sodico,,false
+110,ÁCIDO ACETILSALICÍLICO / CAFEÍNA (Anhidra),500 mg / 30 mg,false
+111,ÁCIDO ACETILSALICÍLICO / CAFEÍNA (Anhidra),500 mg / 30 mg,false
+112,ÁCIDO ACETILSALICÍLICO / CAFEÍNA (Anhidra),500 mg / 30 mg,false
+113,CALCITRIOL,,true
+114,CLOTRIMAZOL,2 g / 100 g,false
+115,Captopril,,false
+116,CARBAMAZEPINA,,true
+117,Cefaclor,,false
+118,"CEFALEXINA / BROMHEXINA, Clorhidrato de",,true
+119,Cefaxona I.m.,,false
+120,Cefotaxima,,false
+121,Ceftrex Im,,false
+122,Ceftriaxona,,false
+123,Cefuracet,,false
+124,Cefuroxima,,false
+125,Cefuroxima,,false
+126,CELECOXIB,"100 mg, 200 mg y 400 mg",true
+127,CELECOXIB,"100 mg, 200 mg y 400 mg",true
+128,CELECOXIB,"100 mg, 200 mg y 400 mg",true
+129,BETAMETASONA / LORATADINA,5 mg / 100 mg / 100 mL,true
+130,BETAMETASONA / LORATADINA,5 mg / 100 mg / 100 mL,true
+131,BETAMETASONA / LORATADINA,5 mg / 100 mg / 100 mL,true
+132,"BETAMETASONA, Acetato de / BETAMETASONA, Fosfato sódico de",2 . 7 1 m g / 3mg / 1 mL,true
+133,Cetirizina,,false
+134,Cholal Modificado,,false
+135,TADALAFIL,5 mg y 20 mg,true
+136,TADALAFIL,5 mg y 20 mg,true
+137,TADALAFIL,5 mg y 20 mg,true
+138,TADALAFIL,5 mg y 20 mg,true
+139,CINARIZINA,,true
+140,Ciproflox,,false
+141,CIPROFLOXACINO,,true
+142,CIPROFLOXACINO,,true
+143,CIPROFLOXACINO,,true
+144,CLARITROMICINA,,true
+145,Clendix,,false
+146,Clexane,,false
+147,Clindamicina,,false
+148,Clopidogrel,,false
+149,Clopidogrel,,false
+150,CLORANFENICOL Levogiro,5 mg / 1 mL,true
+151,Clorfenamina Compuesta,,false
+152,Clorfenamina Compuesta,,false
+153,VALSARTÁN/ HIDROCLOROTIAZI DA,"80 mg/12.5mg, 160mg/12.5mg, 160mg/25mg, 320mg/12.5mg y 320mg/25mg",true
+154,VALSARTÁN/ HIDROCLOROTIAZI DA,"80 mg/12.5mg, 160mg/12.5mg, 160mg/25mg, 320mg/12.5mg y 320mg/25mg",true
+155,"BROMURO DE IPRATROPIO (monohidratado) / SALBUTAMOL, Sulfato de",Ampolleta: (0.5 mg / 2.5 mg) / 2.5 mL; Cartucho: (1.68 mg / 8.77 mg) / 1 mL,true
+156,Combivent. Respimat,,false
+157,Competact,,false
+158,Contac,,false
+159,Controlip,,false
+160,ROSUVASTATINA cálcica,"5 mg, 10 mg, 20 mg y 40 mg",true
+161,ROSUVASTATINA cálcica,"5 mg, 10 mg, 20 mg y 40 mg",true
+162,"DULOXETINA, Clorhidrato de",30 mg y 60 mg,true
+163,"DULOXETINA, Clorhidrato de",30 mg y 60 mg,true
+164,MISOPROSTOL,200 mcg,true
+165,Daflon,,false
+166,Daflon,,false
+167,"ITOPRIDA, Clorhidrato de",50 mg,true
+168,"CLINDAMICINA, Clorhidrato de",300 mg,true
+169,NITAZOXANIDA,500 mg,true
+170,"CLORFENAMINA, Maleato de / FENILEFRINA, Clorhidrato de / PARACETAMOL",2 mg / 5 mg / 500 mg,false
+171,"CLORFENAMINA, Maleato de / FENILEFRINA, Clorhidrato de / PARACETAMOL",2 mg / 5 mg / 500 mg,false
+172,"CLORFENAMINA, Maleato de / PARACETAMOL",0.50 mg / 80 mg / 1 mL,false
+173,DESLORATADINA,,true
+174,"CIANOCOBALAMIN A/ DEXAMETASONA, Fosfato de/ LIDOCAÍNA, Clorhidrato de/ PIRIDOXINA, Clorhidrato de/ TIAMINA, Clorhidrato de",5 m g / 4 m g / 3 0 m g /100 mg / 100 mg,true
+175,DEXAMETASONA,,true
+176,DEXLANSOPRAZOL,30 mg y 60 mg,true
+177,Dextrometorfano Guaifenesina,,false
+178,Diabion,,false
+179,"CIPROTERONA, Acetato de / ETINILESTRADIOL",2 mg / 0.035 mg,true
+180,DICLOFENACO,,true
+181,"Diclofenaco. Vitaminas B1, B6 y B12",,false
+182,"Diclofenaco. Vitaminas B1, B6 y B13",,false
+183,Dicloxacilina,,false
+184,Difenidol,,false
+185,"FENILEFRINA, Clorhidrato de / LORATADINA",20 mg / 5 mg,true
+186,DIMENHIDRINATO,,false
+187,"CLEBOPRIDA, Malato ácido de / SIMETICONA",0.5 mg / 200 mg,true
+188,VALSARTÁN,"40 mg, 80 mg, 160 mg y 320 mg",true
+189,"BETAMETASONA, Dipropionato de /BETAMETASONA, Fosfato sódico de",5 mg / 2 mg / 1 mL,true
+190,KETOROLACO,10 mg,true
+191,"CIANOCOBALAMIN A / DICLOFENACO SÓDICO / PIRIDOXINA, Clorhidrato de / TIAMINA, Mononitrato de",0.25mg/50mg/ 50mg/ 50mg,false
+192,"CIANOCOBALAMIN A / DICLOFENACO SÓDICO / PIRIDOXINA, Clorhidrato de / TIAMINA, Mononitrato de",0.25mg/50mg/ 50mg/ 50mg,false
+193,"CIANOCOBALAMIN A / DICLOFENACO sódico /PIRIDOXINA, Clorhidrato de /TIAMINA, Mononitrato de",1 mg/50 mg/50 mg/ 50 mg,true
+194,"CIANOCOBALAMIN A / DICLOFENACO sódico /PIRIDOXINA, Clorhidrato de /TIAMINA, Mononitrato de",1 mg/50 mg/50 mg/ 50 mg,true
+195,DIACEREÍNA / MELOXICAM,50 mg / 15 mg,true
+196,DIACEREÍNA / MELOXICAM,50 mg / 15 mg,true
+197,Dorixina Forte,,false
+198,Dorixina Relax,,false
+199,"VENLAFAXINA, Clorhidrato de","37.5 mg, 75 mg y 150 mg",true
+200,Elatec,,false
+201,Electrolitos Orales,,false
+202,LEVOFLOXACINO (Hemihidratado),500 mg y 750 mg,true
+203,LEVOFLOXACINO (Hemihidratado),500 mg y 750 mg,true
+204,Enaladil,,false
+205,ENALAPRIL / LERCANIDIPINO,,true
+206,Enterogermina,,false
+207,SIMETICONA / PANTOTENATO CÁLCICO,40 mg / 50 mg,true
+208,Espironolactona,,false
+209,Eutirox 100,,false
+210,"RALOXIFENO, Clorhidrato de",60 mg,true
+211,ETINILESTRADIOL NORELGESTROMIN A,0.600 mg / 6.0 mg,true
+212,"AMLOPIDINO, Besilato de / VALSARTAN",5 mg / 80 mg; 5 mg / 160 mg; 5 mg / 320 mg; 10 mg / 160 mg y 10 mg / 320 mg,true
+213,AMLOPIDINO / VALSARTAN / HIDROCLOROTIAZI DA,5 mg/ 160 mg/ 12.5 mg; 10 mg/160 mg/ 12.5 mg; 5 mg/160 mg/25 mg; 10 mg/160 mg/ 25 mg y 10 mg/320 mg/ 25 mg,true
+214,Fabroven,,false
+215,NAPROXENO sódico / PARACETAMOL,275mg / 300mg,false
+216,Ferranina Fol,,false
+217,FINASTERIDA,,true
+218,NAPROXENO sódico,275 mg y 550 mg,false
+219,FLUCONAZOL,,true
+220,Fluoxetina,,false
+221,ÁCIDO ALENDRÓNICO / COLECALCIFEROL,70 mg / 2800 UI y 70mg / 5600 UI,true
+222,ÁCIDO ALENDRÓNICO / COLECALCIFEROL,70 mg / 2800 UI y 70mg / 5600 UI,true
+223,FOSFOMICINA cálcica monohidratada,500 mg,true
+224,FOSFOMICINA disódica,0 . 5 g / 2 m L y 1g / 4mL,true
+225,FUROSEMIDA,,true
+226,GABAPENTINA,,true
+227,GABAPENTINA,,true
+228,"VILDAGLIPTINA / METFORMINA, Clorhidratro de","50 mg / 500 mg, 50mg / 850mg y 50mg / 1000mg",true
+231,Gasa,,false
+233,Gavindo N,,false
+234,Genoprazol,,false
+235,Genoprazol,,false
+236,Gentamicina,,false
+237,Gentamicina,,false
+238,Glanique,,false
+239,Glibenclamida,,false
+240,GLIMEPIRIDA,,true
+241,GLIMEPIRIDA,,true
+242,Glyvenol,,false
+243,TRIAZOLAM,0.125 mg y 0.25 mg,true
+245,Hidroxocobalamina Tiamina Piridoxina,,false
+246,"AMBROXOL, Clorhidrato de / DEXTROMETORFA NO, Bromhidrato de",(225 mg / 225 mg) / 100 mL y (150 mg / 113 mg) / 100 mL,false
+247,Humalog Mix 25,,false
+248,Humulin N. Insulina Humana,,false
+249,Humylub Ofteno,,false
+250,IBUPROFENO,,true
+251,IBUPROFENO,,true
+252,IBUPROFENO,,true
+253,"LOPERAMIDA, Clorhidrato de",2 mg,true
+254,Isodine Bucofaringeo,,false
+255,ITRACONAZOL,,true
+256,SITAGLIPTINA / METFORMINA,50 mg / 500 mg; 50 mg / 850 mg y 50 mg / 1000 mg,true
+257,SITAGLIPTINA / METFORMINA,50 mg / 500 mg; 50 mg / 850 mg y 50 mg / 1000 mg,true
+258,SITAGLIPTINA,25 mg; 50 mg y 100mg,true
+260,CEFALEXINA (monohidratada),500 mg y 1000 mg,true
+261,CEFALEXINA (monohidratada),500 mg y 1000 mg,true
+262,CEFALEXINA (monohidratada),125 mg / 5 mL,true
+263,LEVETIRACETAM,500 mg y 1 g,true
+264,KETOCONAZOL,,true
+265,KETOCONAZOL,,true
+266,KETOROLACO,,true
+267,KETOROLACO,,true
+268,Krytan Tek Ofteno,,false
+271,Lagricel Ofteno,,false
+272,"TERBINAFINA, Clorhidrato de",1 g / 100 g,false
+273,LAMOTRIGINA,,true
+274,Lantus. Insulina Glargina,,false
+275,"VARDENAFIL, Clorhidrato trihidratado de","5 mg, 10 mg y 20 mg",true
+276,"VARDENAFIL, Clorhidrato trihidratado de","5 mg, 10 mg y 20 mg",true
+277,"VARDENAFIL, Clorhidrato trihidratado de","5 mg, 10 mg y 20 mg",true
+278,Levofloxacino,,false
+279,LEVONORGESTREL,,true
+280,"ESCITALOPRAM, Oxalato de","5 mg, 10 mg y 20 mg",true
+281,"ESCITALOPRAM, Oxalato de","5 mg, 10 mg y 20 mg",true
+282,"ESCITALOPRAM, Oxalato de","5 mg, 10 mg y 20 mg",true
+283,"TRIMEBUTINA, Maleato de / SIMETICONA",100 mg / 37.5 mg y 200 mg / 75 mg,true
+284,"LINCOMICINA monohidratado, Clorhidrato de",3 0 0 m g / m L y 600 mg / 2 mL,true
+285,LINCOMICINA,,true
+286,"ATORVASTATINA, cálcica (trihidratada)","10 mg, 20 mg, 40 mg y 80 mg",true
+287,"ATORVASTATINA, cálcica (trihidratada)","10 mg, 20 mg, 40 mg y 80 mg",true
+288,LISINOPRIL,,true
+289,TIBOLONA,2.5 mg,true
+290,GEMFIBROZILO,600 mg y 900 mg,true
+291,LORATADINA,,false
+292,Loratadina Betametasona,,false
+293,Losartan Hidroclorotiazida,,false
+294,Losartán,,false
+295,Losartán,,false
+296,Losec A-20,,false
+297,PREGABALINA,"25 mg, 50 mg, 75 mg, 150 mg y 300 mg",true
+298,PREGABALINA,"25 mg, 50 mg, 75 mg, 150 mg y 300 mg",true
+299,PREGABALINA,"25 mg, 50 mg, 75 mg, 150 mg y 300 mg",true
+300,NITROFURANTOIN A,50 mg y 100 mg,true
+301,Materna,,false
+303,MELOXICAM,,true
+304,METAMIZOL sódico,,true
+305,Metformina,,false
+306,Metformina-glibenclamida,,false
+307,PREDNISONA,"5 mg, 20 mg y 50 mg",true
+308,Metoprolol,,false
+309,TELMISARTÁN,40 mg y 80 mg,true
+310,TELMISARTÁN,40 mg y 80 mg,true
+311,TELMISARTÁN,40 mg y 80 mg,true
+312,TELMISARTAN/ HIDROCLOROTIAZI DA,"40 mg/12.5 mg, 80 mg/12.5 mg y 80 mg/25 mg",true
+313,TELMISARTAN/ HIDROCLOROTIAZI DA,"40 mg/12.5 mg, 80 mg/12.5 mg y 80 mg/25 mg",true
+314,MICONAZOL,,true
+315,"FENAZOPIRIDINA, Clorhidrato de / NORFLOXACINO",100 mg / 400 mg,true
+316,MISOPROSTOL,,true
+317,MONTELUKAST / LORATADINA,,true
+318,IBUPROFENO,"400 mg, 600 mg y 800mg",true
+319,"AMBROXOL, Clorhidrato de","300 mg / 100 mL, 600 mg / 100 mL y 750 mg / 100 mL",false
+320,NAPROXENO,,false
+321,NAPROXENO,,false
+322,"Naproxeno Sodico, Paracetamol",,false
+323,METAMIZOL sódico,500 mg,true
+324,Neuralin,,false
+325,ESOMEPRAZOL,"2.5 mg, 5 mg y 10 mg",true
+326,ESOMEPRAZOL,20 mg y 40 mg,true
+327,ESOMEPRAZOL,20 mg y 40 mg,true
+328,Next. Tabs,,false
+329,Nikzon,,false
+330,Nimesulida,,false
+331,NITAZOXANIDA,,true
+332,Nitrofurantoina,,false
+333,PIRACETAM,800 mg y 1200 mg,true
+334,"AMLODIPINO, Besilato de",5 mg y 10 mg,true
+335,LEVOTIROXINA SÓDICA / LIOTIRONINA SÓDICA,100 mcg / 20 mcg,true
+336,"GLUCOSAMINA, Sulfato de /MELOXICAM",1500 mg / 15 mg,true
+337,Núcleo C.m.p. Forte,,false
+338,OLANZAPINA,,true
+339,OMEPRAZOL,,false
+340,OMEPRAZOL,,false
+341,Orlistat,,false
+342,Orlistat,,false
+343,CIPROFIBRATO,100 mg,true
+344,Panoto-s,,false
+345,PANTOPRAZOL,,true
+346,PANTOPRAZOL,40mg,true
+347,PARACETAMOL,,false
+348,PARACETAMOL,,false
+349,Paracetamol/cafeina,,false
+350,Paroxetina,,false
+351,"OLOPATADINA, Clorhidrato de",1 mg / mL y 2 mg / mL,true
+352,"PAROXETINA, Clorhidrato de (Hemihidratada)",20 mg,true
+354,"CINITAPRIDA, Bitartrato de",1 mg,true
+355,Pentrexyl,,false
+356,Pharmaton. con Gingeng G115,,false
+357,Pharmaton. con Gingeng G115,,false
+358,Piascledine 300,,false
+359,Picot. Sal de Uvas,,false
+360,Plantaben,,false
+361,Plantago Psyllium,,false
+362,"HIDROXICLOROQU INA, Sulfato de",200 mg,true
+363,"CLOPIDOGREL, Bisulfato de",75 mg y 300 mg,true
+365,DICLOXACILINA sódica monohidratada,250 mg y 500 mg,true
+366,Postday,,false
+367,Pravastatina,,false
+368,Prevefem Complex,,false
+369,"DESVENLAFAXINA, Monohidrato de succinato de",50 mg y 100 mg,true
+370,Prodolina,,false
+371,BUDESONIDA,"0 . 2 5 0 m g / 2 m L , 0.500 mg / 2 mL y",true
+372,Pulmonarom,,false
+373,Qg5,,false
+374,Quadriderm Nf,,false
+375,Redotex,,false
+376,ÁCIDO ASCÓRBICO,1 g / 10 mL,true
+377,ÁCIDO ASCÓRBICO,2 g,true
+378,Redustat,,false
+379,Refresh Tears,,false
+380,"MOMETASONA, Furoato de",500 mg / 1 g,true
+381,DIMETICONA / MAGALDRATO,1 g / 8 g / 100 mL,false
+382,DIMETICONA / MAGALDRATO,1 g / 8 g / 100 mL,false
+383,CLONAZEPAM,0.5 mg y 2 mg,true
+384,CLONAZEPAM,0.5 mg y 2 mg,true
+385,Rivotril. Gotas,,false
+386,Rocephin Im,,false
+387,Salbutamol,,false
+388,Secotex Ocas,,false
+389,"CAFEÍNA / FENILEFRINA, Clorhidrato de / PARACETAMOL",50 mg / 5 mg / 500 mg,false
+390,"METOPROLOL, Succinato de","23.75 mg, 47.5 mg, 95 mg y 190 mg",true
+391,"METOPROLOL, Succinato de / HIDROCLOROTIAZI DA",95 mg / 12.5 mg,true
+392,SENÓSIDOS A-B,,false
+393,SENÓSIDOS A-B,,false
+394,Sensibit,,false
+395,"BETAHISTINA, Diclorhidrato de","8 mg, 16 mg y 24 mg",true
+396,"FLUTICASONA, Propionato de / SALMETEROL, Xinafoato de","50 mcg/100 mcg, 50 mcg/250 mcg y 50 mcg /500 mcg",true
+397,NICERGOLINA,10 mg y 30 mg,true
+398,Sertralina,,false
+399,Severin N.f.,,false
+400,HIDROSMINA,200 mg,true
+401,Sildenafil,,false
+402,Silka Medic,,false
+403,Simvastatina,,false
+404,"KETOROLACO TROMETAMINA / TRAMADOL, Clorhidrato de",10 mg / 25 mg,true
+405,MONTELUKAST Sódico,10 mg,true
+406,MONTELUKAST Sódico,4 mg y 5 mg,true
+407,Sinuberase,,false
+408,"TIZANIDINA, Clorhidrato de",2 mg,true
+410,CITICOLINA SÓDICA,500 mg,true
+412,CINARIZINA,75 mg,true
+413,Subsalicilato de Bismuto,,false
+416,"KETANSERINA / METRONIDAZOL / MICONAZOL, Nitrato de",36 mg / 500 mg / 100 mg,true
+419,KETOROLACO TROMETAMINA,2 g / 100 g,true
+420,Systane,,false
+421,"ÁCIDO ACETILSALICÍLICO / FENILEFRINA, Bitartrato de/ CLORFENAMINA, Maleato de",324mg / 8mg / 2mg; 500mg / 8mg / 2mg y 338mg / 7.8mg / 2mg,false
+422,"ÁCIDO ACETILSALICÍLICO / FENILEFRINA, Bitartrato de/ CLORFENAMINA, Maleato de",324mg / 8mg / 2mg; 500mg / 8mg / 2mg y 338mg / 7.8mg / 2mg,false
+423,"ÁCIDO ACETILSALICÍLICO / FENILEFRINA, Bitartrato de/ CLORFENAMINA, Maleato de",324mg / 8mg / 2mg; 500mg / 8mg / 2mg y 338mg / 7.8mg / 2mg,false
+424,Tabcin 500,,false
+425,Tacex Im,,false
+426,ALPRAZOLAM,"0.25 mg, 0.5 mg, 1 mg y 2 mg",true
+427,PARACETAMOL / CLORZOXAZONA,300 mg / 250 mg,true
+428,Tamsulosina,,false
+429,PANTOPRAZOL magnésico dihidratado,20 mg y 40 mg,true
+430,TELMISARTÁN,,true
+431,TELMISARTÁN,,true
+432,PARACETAMOL,80 mg y 150 mg,false
+433,PARACETAMOL,80 mg y 150 mg,false
+434,PARACETAMOL,80 mg y 150 mg,false
+435,PARACETAMOL,3.2 g / 100 mL,false
+436,ATENOLOL / CLORTALIDONA,50 mg/12.5 mg y 100 mg/25 mg,true
+437,ATENOLOL,50 mg y 100 mg,true
+438,Terbinafina,,false
+439,Terbinafina,,false
+440,Terbinafina,,false
+441,OXITETRACICLINA clorhidrato de,500 mg,true
+442,OXITETRACICLINA clorhidrato de,500 mg,true
+443,"PARACETAMOL / FENIRAMINA, Maleato de / FENILEFRINA, Clorhidrato de",650 mg / 20 mg / 10 mg,false
+444,Tiaminal B12,,false
+445,TOPIRAMATO,,true
+446,"PARACETAMOL / TRAMADOL, Clorhidrato de",325 mg / 37.5 mg y 162.5 mg / 18.75 mg,true
+447,TRAMADOL / DICLOFENACO,,true
+448,TRAMADOL / DICLOFENACO,,true
+449,TRAMADOL / DICLOFENACO,,true
+450,TRAVOPROST,0.03 mg / mL y 0.04 mg / mL,true
+451,LINAGLIPTINA,5 mg,true
+452,"CAOLÍN, coloidal / NEOMICINA, Sulfato de / PECTINA, cítrica anhidra",280 mg /129 mg / 30 mg,false
+453,Trental,,false
+454,Trexen Duo,,false
+455,Trimetoprima Sulfametoxazol,,false
+456,PARACETAMOL,750 mg,true
+457,Ulsen,,false
+458,OMEPRAZOL,40 mg,true
+459,Unesia,,false
+460,Uniclar,,false
+461,SUCRALFATO,1062.50 mg,true
+462,"FLUOCINOLONA, Acetónido de / METRONIDAZOL / NISTATINA","0.5 mg / 500 mg / 100,000 UI",true
+463,DIOSMINA / HESPERIDINA,450 mg / 50 mg,true
+464,"CONDROITINA, Sulfato sódico de / GLUCOSAMINA, Sulfato de",1200 mg / 1500 mg,true
+465,DIOSMINA / Dobesilato de CALCIO / HESPERIDINA,225 mg/250 mg/ 25 mg,true
+466,CUMARINA / TROXERUTINA,30 mg / 180 mg,true
+474,Venlafaxina,,false
+475,MEBENDAZOL / QUINFAMIDA,300 mg / 150 mg,false
+476,"SILDENAFIL, Citrato de",50 mg y 100 mg,true
+477,"SILDENAFIL, Citrato de",50 mg y 100 mg,true
+478,Vick Vaporub,,false
+479,Vick Vaporub,,false
+480,Vitacilina,,false
+481,Vytorin 10/20,,false
+482,ALFUZOSINA,10 mg,true
+483,Xl-3,,false
+484,Xl-3,,false
+485,DROSPIRENONA / ETINILESTRADIOL,3 mg / 0.02 mg; 3 mg / 0.03mg,true
+486,Yasmin 24/4,,false
+487,Zactos,,false
+488,"CEFUROXIMA, Acetoxietil de",250 mg y 500 mg,true
+489,EZETIMIBA / SIMVASTATINA,10mg/10mg; 10 mg/20 mg; 10 mg/40 mg y 10 mg/80 mg,true
+490,Zofilip,,false
