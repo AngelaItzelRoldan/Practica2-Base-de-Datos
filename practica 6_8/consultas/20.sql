@@ -1,0 +1,1 @@
+SELECT DISTINCT d.venta_id FROM detalle_venta d WHERE NOT EXISTS (SELECT 1 FROM detalle_compra c WHERE c.compra_id=1 AND NOT EXISTS (SELECT 1 FROM detalle_venta x WHERE x.venta_id=d.venta_id AND x.producto_id=c.producto_id));

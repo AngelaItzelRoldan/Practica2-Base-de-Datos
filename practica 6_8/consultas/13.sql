@@ -1,0 +1,1 @@
+SELECT DISTINCT d.compra_id FROM detalle_compra d WHERE NOT EXISTS (SELECT 1 FROM medicamento m WHERE m.requierereceta AND NOT EXISTS (SELECT 1 FROM detalle_compra x WHERE x.compra_id=d.compra_id AND x.producto_id=m.producto_id));
