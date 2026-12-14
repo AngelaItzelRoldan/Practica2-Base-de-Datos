@@ -1,0 +1,20 @@
+BEGIN;
+SELECT comprobar_grupos('recuento inicial');
+DO $$ DECLARE g1 int; g2 int; folio int; n int;
+BEGIN
+ SELECT min(id_grupo),max(id_grupo) INTO g1,g2 FROM grupos g WHERE NOT EXISTS (SELECT 1 FROM inscripciones i WHERE i.id_grupo=g.id_grupo AND matricula_estudiante='2022-001');
+ IF g1 IS NULL OR g1=g2 THEN RAISE EXCEPTION 'Faltan grupos libres'; END IF;
+ INSERT INTO inscripciones(matricula_estudiante,id_grupo,fecha_inscripcion) VALUES('2022-001',g1,current_date) RETURNING id_inscripcion INTO folio;
+ PERFORM comprobar_grupos('alta');
+ UPDATE inscripciones SET id_grupo=g2 WHERE id_inscripcion=folio;
+ PERFORM comprobar_grupos('cambio');
+ DELETE FROM inscripciones WHERE id_inscripcion=folio;
+ PERFORM comprobar_grupos('baja');
+ SELECT count(*) INTO n FROM inscripciones WHERE matricula_estudiante='2022-001';
+ DELETE FROM estudiantes WHERE matricula='2022-001';
+ IF NOT FOUND OR n=0 OR EXISTS(SELECT FROM inscripciones WHERE matricula_estudiante='2022-001') THEN RAISE EXCEPTION 'Cascada incompleta'; END IF;
+ RAISE NOTICE 'Baja 2022-001: % inscripciones antes, 0 después',n;
+ PERFORM comprobar_grupos('borrado en cascada');
+END $$;
+TABLE diferencias;
+ROLLBACK;

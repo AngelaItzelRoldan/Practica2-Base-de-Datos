@@ -1,0 +1,1 @@
+SELECT id,nombre FROM producto WHERE precioventa<25 ORDER BY id;
